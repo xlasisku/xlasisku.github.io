@@ -1,5 +1,5 @@
 use std::{
-    collections::{BTreeSet, HashMap},
+    collections::{BTreeSet, HashMap, HashSet, hash_map::Entry as MapEntry},
     fmt::Write as _,
     fs,
     io::{Write as _, stdout},
@@ -162,6 +162,11 @@ struct WordDefinition {
     rafsi: Option<String>,
     official_rafsi: Option<String>,
     experimental_rafsi: Option<String>,
+
+    /// Not from the API: we fill this in with the word we asked about, so we
+    /// can catch a `definitionid` that shows up under two different words.
+    #[serde(skip)]
+    word: String,
 }
 
 #[derive(Serialize)]
@@ -251,7 +256,7 @@ fn request_word(client: &Client, word: &str) -> Result<Vec<WordDefinition>> {
 }
 
 fn fetch_definitions(client: &Client, lang: &str, langid: u32) -> Result<Vec<Definition>> {
-    let mut by_id = HashMap::new();
+    let mut by_id: HashMap<u64, Definition> = HashMap::new();
     let mut total = 0;
     for page in 1 .. {
         let response = get_page(client, langid, page)?;
@@ -261,7 +266,24 @@ fn fetch_definitions(client: &Client, lang: &str, langid: u32) -> Result<Vec<Def
         total = response.total;
         for raw in response.definitions {
             let definition: Definition = serde_json::from_value(raw)?;
-            by_id.insert(definition.definitionid, definition);
+            match by_id.entry(definition.definitionid) {
+                // same id, different word: a real collision (the jbovlaste bug)
+                MapEntry::Occupied(o) if o.get().valsiword != definition.valsiword => {
+                    return Err(format!(
+                        "id {} is shared by `{}` and `{}` in `{lang}`",
+                        definition.definitionid,
+                        o.get().valsiword,
+                        definition.valsiword
+                    )
+                    .into());
+                }
+                // same word again: pagination overlap, harmless (the `len() <
+                // total` check below will still notice we came up short)
+                MapEntry::Occupied(_) => {}
+                MapEntry::Vacant(v) => {
+                    v.insert(definition);
+                }
+            }
         }
         print!("\r`{lang}` {}/{total}\x1b[K", by_id.len());
         flush!();
@@ -338,12 +360,36 @@ fn fetch_rafsi(client: &Client, words: &[Entry]) -> Result<RafsiById> {
                 while let Some(&word) = todo.get(next.fetch_add(1, Ordering::Relaxed)) {
                     match with_retries(|| request_word(client, word)) {
                         Ok(definitions) => {
-                            let mut guard = rafsi.lock().unwrap();
-                            guard.extend(definitions.into_iter().map(|d| (d.definitionid, d)));
-                            let n = done.fetch_add(1, Ordering::Relaxed) + 1;
-                            print!("\rrafsi {n}/{total}\x1b[K");
-                            flush!();
-                            drop(guard);
+                            let mut conflicts = Vec::<String>::new();
+                            {
+                                let mut guard = rafsi.lock().unwrap();
+                                for mut d in definitions {
+                                    d.word = word.to_string();
+                                    match guard.entry(d.definitionid) {
+                                        // same id under a different word:
+                                        // collision
+                                        MapEntry::Occupied(o) if o.get().word != d.word => {
+                                            conflicts.push(format!(
+                                                "id {} is shared by `{}` and `{}`",
+                                                d.definitionid,
+                                                o.get().word,
+                                                d.word
+                                            ));
+                                        }
+                                        // same word, same id: already have it
+                                        MapEntry::Occupied(_) => {}
+                                        MapEntry::Vacant(v) => {
+                                            v.insert(d);
+                                        }
+                                    }
+                                }
+                                let n = done.fetch_add(1, Ordering::Relaxed) + 1;
+                                print!("\rrafsi {n}/{total}\x1b[K");
+                                flush!();
+                            }
+                            if !conflicts.is_empty() {
+                                failures.lock().unwrap().extend(conflicts);
+                            }
                         }
                         Err(e) => failures.lock().unwrap().push(format!("{word}: {e}")),
                     }
@@ -367,16 +413,25 @@ fn fetch_rafsi(client: &Client, words: &[Entry]) -> Result<RafsiById> {
 }
 
 /// Copies rafsi onto each entry, matching on `definitionid`. Entries that
-/// lensisku returned nothing for are left empty.
-fn apply_rafsi(words: &mut [Entry], rafsi: &RafsiById) {
+/// lensisku returned nothing for are left empty. Errors if an id maps to a
+/// different word than the entry we're applying it to.
+fn apply_rafsi(words: &mut [Entry], rafsi: &RafsiById) -> Result<()> {
     for entry in words.iter_mut().filter(|entry| wants_rafsi(&entry.pos)) {
         let Some(definition) = rafsi.get(&entry.definitionid) else {
             continue;
         };
+        if definition.word != entry.word {
+            return Err(format!(
+                "definitionid {} is `{}` in the list but `{}` in the per-word endpoint",
+                entry.definitionid, entry.word, definition.word
+            )
+            .into());
+        }
         entry.api_rafsi = split_rafsi(definition.rafsi.as_deref());
         entry.official_rafsi = split_rafsi(definition.official_rafsi.as_deref());
         entry.experimental_rafsi = split_rafsi(definition.experimental_rafsi.as_deref());
     }
+    Ok(())
 }
 
 /// gismu/cmavo/fu'ivla whose notes mention a rafsi that jvotci doesn't know
@@ -386,8 +441,7 @@ fn write_rafsi_comparison(words: &[Entry]) -> Result<()> {
         .iter()
         .filter(|word| {
             wants_rafsi(&word.pos)
-                && !word.guessed_notes_rafsi.is_empty()
-                && word.jvotci_rafsi != word.guessed_notes_rafsi
+                && word.guessed_notes_rafsi.iter().any(|rafsi| !word.jvotci_rafsi.contains(rafsi))
         })
         .map(RafsiComparison::from)
         .collect::<Vec<_>>();
@@ -428,9 +482,22 @@ fn main() -> Result<()> {
         println!();
     }
 
+    // each definition lives in exactly one language, so ids must be unique
+    // across the whole vec, not just within a language
+    let mut seen = HashSet::new();
+    for word in &words {
+        if !seen.insert(word.definitionid) {
+            return Err(format!(
+                "definitionid {} appears twice across langs (`{}`, `{}`)",
+                word.definitionid, word.word, word.lang
+            )
+            .into());
+        }
+    }
+
     // the list endpoint doesn't include rafsi, so ask about each word
     let rafsi = fetch_rafsi(&client, &words)?;
-    apply_rafsi(&mut words, &rafsi);
+    apply_rafsi(&mut words, &rafsi)?;
 
     // write
     // allwords.txt

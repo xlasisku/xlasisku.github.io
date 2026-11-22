@@ -409,19 +409,6 @@
     "notes": "{flese} is an experimental gismu and the short rafsi -les- is not officially assigned. For the term \"Absurdism\" itself, consider: te lesrxapsurdie. The Absurd in this case is that associated with, for example, Albert Camus and other philosophers."
   },
   {
-    "word": "loglo",
-    "lang": "en",
-    "def": "$x_1$ pertains to Loglan language/culture in aspect $x_2$",
-    "jvotci_rafsi": [
-      "log",
-      "glo"
-    ],
-    "guessed_notes_rafsi": [
-      "log"
-    ],
-    "notes": "Proposed rafsi -log- and -glo-"
-  },
-  {
     "word": "maftaroko",
     "lang": "en",
     "def": "$x_1$ is tarot (the method of divination).",
@@ -699,27 +686,6 @@
       "von"
     ],
     "notes": "Blend of -von- (< {vo} 'four') and tesseract. (*{teserakto} would fall off.)"
-  },
-  {
-    "word": "vujnu",
-    "lang": "en",
-    "def": "$x_1$ is the subtraction-difference of $x_2$ and $x_3$ (and $x_4$ etc.); $x_1 = x_2 - x_3$ [ $- x_4$ etc.]",
-    "jvotci_rafsi": [
-      "vuj",
-      "vu'u"
-    ],
-    "experimental_rafsi": [
-      "vuj",
-      "vu'u"
-    ],
-    "api_rafsi": [
-      "vuj",
-      "vu'u"
-    ],
-    "guessed_notes_rafsi": [
-      "vuj"
-    ],
-    "notes": "Near-synonymous to {selsumji}, but better conveys the concept of \"subtraction\", as opposed to merely \"addend\", as well as being more convenient for lujvo. See {vu'u}, {sumji}, {pilji}, {dilcu}, {frinu}. Proposed rafsi: -vuj-, -vu'u-"
   },
   {
     "word": "zanfu",
