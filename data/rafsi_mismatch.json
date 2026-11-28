@@ -141,15 +141,6 @@
     "notes": "Could be physical or electronic record. See also {cukta}, {ciska}, {uencu}.  Proposed rafsi -do'u-"
   },
   {
-    "word": "dolna",
-    "lang": "en",
-    "def": "$x_1$ is a (topological) hole in object $x_2$",
-    "jvotci_rafsi": [
-      "dol"
-    ],
-    "notes": "Refers to a \"hole\" in the topological sense, i.e. one which goes all the way through an object, such as a hole in a sheet of paper. For non-topological holes (ones that do not go all the way through, such as a hole in the ground), use {kevna}. See also {canko}, {kalri}, {canlu}. Proposed rafsi -dol-"
-  },
-  {
     "word": "dutso",
     "lang": "en",
     "def": "$x_1$ is clockwise/right-turn-direction of[/to] $x_2$ along/following track $x_3$ [path] in frame of reference $x_4$ (where the axis is within the region defined by the track as the boundary, as viewed from and defined by view(er) $x_4$; see notes); $x_1$ is locally to the right of $x_2$, according to $x_4$, constrained along $x_3$; $x_1$ is along a right turn from $x_2$ along path $x_3$, as viewed in frame $x_4$.",

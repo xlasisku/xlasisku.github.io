@@ -8580,6 +8580,7 @@ en benvaukre
 en benxaMIN
 en benxadba
 en benzo
+en berLIN
 en berbere
 en berberi
 en berberida
@@ -8598,7 +8599,6 @@ en berlaua
 en berlaua'ygu'e
 en berlo'u
 en berlu
-en berlÃÆÃâÃâÃÂ¬n
 en bermau
 en bernanjudri
 en berpau
@@ -8927,6 +8927,7 @@ en bobas
 en bodga,ias
 en bodisadvas
 en bodlisadva
+en bodveua
 en bofcu
 en bofkosta
 en bofsnipa
@@ -9946,6 +9947,7 @@ en cinlysko
 en cinlyze'a
 en cinmle
 en cinmo
+en cinmrunge'unxro'anmro'inmlo'u
 en cino
 en cinogeipa
 en cinono
@@ -10189,6 +10191,7 @@ en clamau
 en clame'a
 en clamrega'a
 en clamresri
+en clana'a
 en clanebda'u
 en clani
 en clapa'i
@@ -11722,6 +11725,7 @@ en djedi
 en djeiesi
 en djeikyb
 en djein
+en djeinpo
 en djeisone
 en djekarni
 en djekico'o
@@ -11810,6 +11814,7 @@ en doitclan
 en dokcu
 en dolmeni
 en dolna
+en dolylu'a
 en donma'o
 en donmoi
 en donri
@@ -12232,6 +12237,7 @@ en erno
 en ernygu'e
 en ernyjoibrito
 en ernyjoiritkelto
+en erpesti
 en erpi
 en erse
 en erskulu
@@ -12309,6 +12315,7 @@ en facyborselkaizilkanpyborselkaimau'yraunzu
 en facycku
 en facyza'i
 en fadme'e
+en fadna'a
 en fadni
 en fadnysau
 en fadyku'u
@@ -14297,7 +14304,7 @@ en iu'u
 en iuctcouo
 en iucu'i
 en iuktana
-en iuktekybau
+en iuktanybau
 en iumle
 en iumre
 en iunai
@@ -15167,6 +15174,7 @@ en jinrcaiba
 en jinrcaibyca'u
 en jinru
 en jinsa
+en jinsime
 en jinsru
 en jintitnanba
 en jinto
@@ -16080,6 +16088,7 @@ en kelsnada
 en kelterfrata'o
 en kelto
 en keltrmanvano
+en kelvano
 en kelvo
 en kelvrfarenxaito
 en kemjbosely'ircykepsamborxrakibmo'isro
@@ -16248,6 +16257,7 @@ en kilrango
 en kilrangytunta
 en kiltci
 en kilto
+en kilxare
 en kimbali
 en kincmi
 en kinda
@@ -16468,6 +16478,7 @@ en kojna
 en kokaKOlys
 en kokain
 en kokcinela
+en kokmantodi
 en kokso
 en koksypalma
 en koksytricu
@@ -16724,6 +16735,7 @@ en ku'urcedru
 en ku'urdi
 en ku'urdjatsi
 en ku'urfoizgu
+en ku'urgrute
 en ku'urjuniperu
 en ku'urkupresu
 en ku'urmartesi
@@ -17279,6 +17291,7 @@ en lerfanva
 en lerfi'ubu
 en lerfu
 en lerfusu
+en lergimsle
 en lerkoma
 en lerldjamo
 en lerlogji
@@ -17450,6 +17463,7 @@ en lisri
 en liste
 en listigni
 en lisxra
+en lisxucu
 en lisybartu
 en lisycku
 en lisysku
@@ -18676,6 +18690,7 @@ en mosyvi'u
 en motcikos
 en motcis
 en motsa
+en motsyske
 en moxna
 en moxnibzanborpai
 en mozmbike
@@ -20907,6 +20922,7 @@ en plitadji
 en plitxadni'enri
 en plivei
 en plixa
+en plixako
 en plixau
 en plixaudai
 en plixauvla
@@ -25210,7 +25226,7 @@ en snignati
 en sniju
 en snikemsamtermi'e
 en snile'u
-en snilersitele
+en snilerpona
 en snima'o
 en snime
 en snimyma'a
@@ -25850,6 +25866,7 @@ en sriuu
 en srogau
 en srokajna
 en sropanka
+en sropu'i
 en srota'e
 en srubo'u
 en srukla
@@ -25918,6 +25935,7 @@ en stidi
 en stigau
 en stika
 en stika zei uidje
+en stilamdu
 en stima
 en stimuje
 en stinalspe
@@ -26497,6 +26515,7 @@ en tcecla
 en tcecli
 en tcecne
 en tcecrogau
+en tcederu
 en tcefri
 en tcegei
 en tceinki
@@ -28491,6 +28510,7 @@ en ualdo
 en ualno
 en uan
 en uanai
+en uando
 en uanji
 en uanta
 en uapei
@@ -28584,7 +28604,7 @@ en umfi
 en umpalumpa
 en umre
 en umri'a
-en umvanu
+en umvano
 en ungulata
 en unikodypors
 en uniks
@@ -32548,6 +32568,7 @@ jbo a'unai
 jbo a'unmo
 jbo a'y
 jbo abu
+jbo abvloni
 jbo adji
 jbo adzau
 jbo afta
@@ -32556,6 +32577,7 @@ jbo aicu'i
 jbo aidji
 jbo aigri
 jbo ainai
+jbo aindilagva
 jbo ainmo
 jbo aiste
 jbo akcoloti
@@ -33040,7 +33062,6 @@ jbo cintolcando
 jbo cintypu'i
 jbo cinza
 jbo cipcta
-jbo cipi'ixa
 jbo cipmujgau
 jbo cipni
 jbo cipra
@@ -33100,6 +33121,7 @@ jbo clinu
 jbo clira
 jbo clite
 jbo cliva
+jbo clizu'e
 jbo clubi'o
 jbo clugau
 jbo clupa
@@ -33510,6 +33532,7 @@ jbo e'inde
 jbo e'o
 jbo e'onde
 jbo e'u
+jbo e'uly'ujbang
 jbo e'unde
 jbo e'y
 jbo ebu
@@ -33888,6 +33911,7 @@ jbo gubytcita
 jbo gugde
 jbo gugdecunu
 jbo gugdejupu
+jbo gugjimitri
 jbo guglsisku
 jbo guglypevgri
 jbo guglyzamgri
@@ -34525,6 +34549,7 @@ jbo kobli
 jbo koi
 jbo koizva
 jbo kojna
+jbo kokmantodi
 jbo kolburi
 jbo kolcna
 jbo kolme
@@ -35043,6 +35068,7 @@ jbo mu'o
 jbo mu'u
 jbo mu'umgu
 jbo mucti
+jbo mudmbe
 jbo mudri
 jbo mudycutci
 jbo mukti
@@ -35348,6 +35374,7 @@ jbo odbenu
 jbo oi
 jbo oi'u
 jbo oicli'a
+jbo oicmo
 jbo oinai
 jbo oinmo
 jbo okrindi
@@ -36957,6 +36984,7 @@ jbo xanka
 jbo xanlai
 jbo xanri
 jbo xantamji
+jbo xapi'ici
 jbo xarci
 jbo xarna'u
 jbo xarnu
