@@ -313,8 +313,8 @@ $x_1$ is Guaraní in aspect $x_2$.
 -n
 Can also mean Paraguayan (as in {abniienygu'e}). See also {ketco}, {rindo}, {nengatu}, {brazo}.
 ---
-abniienybau lujvo 1 (en)
-$x_1$ is the Guarani language used by $x_2$ to communicate $x_2$.
+abniienybau lujvo 2 (en)
+$x_1$ is the Guarani language used by $x_2$ to communicate $x_3$.
 -n
 See also {abniiena}, {bangu}.
 ---
@@ -517,6 +517,21 @@ Expresses an intent/will to act or continue, the lack thereof, or an intent to g
 ai'y cmavo BY2 2 (en)
 letteral for i when ending a diphthong (ai, ei, oi), sometimes written as ị
 ---
+aicti fu'ivla 1 (en)
+$x_2$ represents Haitian culture/history/nationality in aspect $x_2$.
+-n
+See also {bemjoitco}, {atlanto}, {karbi'ano}, {jmaiko}.
+---
+aictygu'e lujvo 1 (en)
+$a_1=g_1$ is Haiti.
+-n
+See also {aicti}, {midbemo}, {bemro}, {gugde}.
+---
+aictyxrebau lujvo 1 (en)
+$x_1$ is the Haitian Creole language spoken by $x_2$ to communicate $x_3$.
+-n
+See also {aicti}, {xrebau}.
+---
 aicu'i cmavo-compound UI*1 100001 (en)
 attitudinal: intent - indecision - rejection/refusal.
 ---
@@ -556,25 +571,10 @@ $x_1=l_1$ is a to-do-list for $x_2$; $x_1=l_1$ is a list of things that $x_2$ in
 -n
 From {ai} and {liste}. Compare {aidji}, {zukte}, {eiste}
 ---
-aitci fu'ivla 1 (en)
-$x_2$ represents Haitian culture/history/nationality in aspect $x_2$.
--n
-See also {bemjoitco}, {atlanto}, {karbi'ano}, {jmaiko}.
----
 aitco fu'ivla 1 (en)
 $x_1$ Armenian in aspect $x_2$
 -n
 See also {kafkaso}, {kartuli}.
----
-aitcygu'e lujvo 1 (en)
-$a_1=g_1$ is Haiti.
--n
-See also {aitci}, {midbemo}, {bemro}, {gugde}.
----
-aitcyxrebau lujvo 1 (en)
-$x_1$ is the Haitian Creole language spoken by $x_2$ to communicate $x_3$.
--n
-See also {aitci}, {xrebau}.
 ---
 aitxero fu'ivla 3 (en)
 $x_1$ is ethereal/the ether
@@ -753,6 +753,11 @@ almapamla fu'ivla 4 (en)
 $x_1$ is a plant symbolizing the idea of love, to $x_2$.
 -n
 Western literature is full of works that use roses as romantic symbols, and many other cultures use other flowers for more or less the same purpose. Similarly, the $x_1$ of .almapamla symbolically represents the idea of love itself. For native English-speaking Lojbanists, a rose will likely be a common example of an $x_1$,  but it could be any plant. $x_2$ can be either the author or audience of any spoken or written text which uses $x_1$ to represent love. See also {spati}, {rozgu}, {prami}, {sinxa}. Unrelated to the similar-sounding {alma} and {palma}.
+---
+almendra fu'ivla 1 (en)
+$x_1$ is an almond (Prunus amygdalus) of species/breed $x_2$.
+-n
+See also {smela}, {ri'orsmela}, {grute}, {narge}.
 ---
 almi fu'ivla 1 (en)
 $x_1$ is some aluminium or aluminum (the metal, symbol Al).
@@ -1038,10 +1043,15 @@ $x_1$ admit to themselves that they $x_2$ (ka)
 -n
 See also {radji'i}, {tugni}, {jinvi}, {randa}, {curmi}, {jetnu}, {jitfa}, {stace}
 ---
-ankabuta fu'ivla 4 (en)
+anka fu'ivla 1 (en)
+$x_1$ is a spider (order Araneae) of species/breed $x_2$.
+-n
+Short form of {ankabuta}, see also {jukni}, {cmiju}, {ckopi}, {cinki}, {cumba}, {artropoda}.
+---
+ankabuta fu'ivla 3 (en)
 $x_1$ is a spider (order Araneae) of species $x_2$
 -n
-More specific than {jukni}. See {cinki}, {cumba}, {artropoda}
+More specific than {jukni}. See {anka}, {cinki}, {cumba}, {artropoda}
 ---
 anketo fu'ivla 2 (en)
 $x_1$ is a questionnaire, form containing a list of questions $x_2$; $x_1$ is a means of gathering information for a survey $x_2$
@@ -1342,6 +1352,9 @@ The Ultima lobe of 486958 Arrokoth.
 -n
 See also: ".{arokotf}", ".{arokotftul}"
 ---
+arpa fu'ivla 1 (en)
+$x_1$ is a harp
+---
 arpi fu'ivla 1 (en)
 $x_1$ is a scar on $x_2$
 -n
@@ -1546,6 +1559,11 @@ atmosfe fu'ivla 1 (en)
 $x_{1}$ is $x_{2}$ atmospheres [non-metric unit] in pressure (default is 1) by standard $x_{3}$.
 -n
 Standard may include 'standard atmosphere', 'technical atmosphere' etc. See also {danre}, {minli}, {paska}.
+---
+atmyjolycaundi lujvo 1 (en)
+$x_1$ has AuDHD (autism + ADHD) in aspect $x_2$.
+-n
+See also {atmi}, {joi}, {caundi}.
 ---
 atmysekpu lujvo 1 (en)
 $s_1$ is the autism spectrum, a gamut of all $s_2=a_1$ that are autistic in aspect $a_2$
@@ -1802,6 +1820,9 @@ ba'ostu lujvo 3 (en)
 $s_1$ is a nursery where $b_1$ grows to size/form $b_2$ from $b_3$.
 -n
 Cf. {ba'orzu'e}, {cange}, {spati}, {tsiju}.
+---
+ba'otca lujvo 1 (en)
+$x_1$ is $x_2$’s hometown, the town where they grew up
 ---
 ba'u cmavo UI3 100000 (en)
 discursive: exaggeration - accuracy - understatement.
@@ -41934,7 +41955,7 @@ See {ba}, {za}, {bavjbi}, {bavda'o}, {puvza}
 baxmasi fu'ivla 1 (en)
 $x_1$ represents Bahamian culture in aspect $x_2$.
 -n
-See also {midbemo}, {karbi'ano}, {cku'uba}, {aitci}, {ctaiino}.
+See also {midbemo}, {karbi'ano}, {cku'uba}, {aicti}, {ctaiino}.
 ---
 baxmasi'ygu'e lujvo 1 (en)
 $b_1=g_1$ is the Bahamas.
@@ -43474,7 +43495,7 @@ $x_1$ is Friday of week $x_2$ on calendar $x_3$.
 -n
 Synonyms: {jimdei}, {mumdei}. See also {cicnydei}, {zirdei}.
 ---
-bladembi lujvo 2 (en)
+bladembi lujvo 3 (en)
 $x_1$ is indigo (Indigofera sp.) of species/variety $x_2$.
 -n
 Cf. {zirpu}, {blanu}, {me'andi}.
@@ -43878,7 +43899,7 @@ $x_{1}$ is a has crust with crust-blood $x_{2}$.
 blusfani lujvo 4 (en)
 $x_1$ is a mosquito/blood-sucking diptera of genus/species $x_2$.
 -n
-Cf. {marlari}, {civla}.
+Cf. {marlari}, {civla}, {sfani}, {ckuliki}, {zanzara}.
 ---
 blutu'u lujvo 2 (en)
 $t_1$ is a vessel with blood/vital fluid $c_1$ of organism $c_2$.
@@ -46410,7 +46431,7 @@ $x_{1}$ is a cart/carriage/wagon [wheeled vehicle] for carrying $x_{2}$, propell
 -n
 See also {karce}, {xislu}, {marce}, {matra}.
 ---
-carcna lujvo 4 (en)
+carcna lujvo 5 (en)
 $ca_1=cn_1$ is a drill [rotating, bladed digging tool] for digging $cn_2$
 -n
 See also {carna}, {canpa}, {carka'a}
@@ -47132,6 +47153,8 @@ morning sickness
 ---
 cesmakfa lujvo 3 (en)
 $x_1$ (event) is a miracle/miraculous
+-n
+See also {censa}, {makfa}.
 ---
 cespre lujvo -1 (en)
 $x_{1}$ is a person-holy with hold as holy $x_{2}$.
@@ -48145,13 +48168,16 @@ $x_{1}$ learns $x_{2}$ (du'u) about subject $x_{3}$ from source $x_{4}$ (obj./ev
 -n
 See also {ctuca}, {tadni}, {djuno}, {ckule}.
 ---
+cilro'i lujvo 1 (en)
+$x_1$ is a quantity of/is made of/contains asbestos $x_2$.
+---
 cilta gismu [-cil-] 100000 (en)
 $x_{1}$ is a thread/filament/wire [shape/form] of material $x_{2}$.
 -n
 See also {fenso}, {nivji}, {skori}, {silka}.
 ---
-cilyro'i lujvo 0 (en)
-$x1$ is a quantity of/is made of/contains asbestos
+cilyro'i lujvo 1 (en)
+$x_1$ is a quantity of/is made of/contains asbestos
 -n
 from {cilta} + {rokci}
 ---
@@ -49231,7 +49257,7 @@ See also {jinmrkoperniki}, {jinme}, {xukmi}.
 ckopi gismu 4 (en)
 $x_1$ is a scorpion/vinegaroon (stinging arachnid) of species/variety $x_2$
 -n
-Synonym of {skorpiio}, {ja'urjukni}.
+Synonym of {skorpiio}, {skoripi}, {ja'urjukni}.
 ---
 ckotava fu'ivla 1 (en)
 $x_1$ pertains to Kotava language in aspect $x_2$
@@ -49282,7 +49308,7 @@ Also college, university.  See also {cilre}, {ctuca}, {tadni}.
 ckuliki fu'ivla 2 (en)
 $x_1$ is a mosquito of species/breed $x_2$
 -n
-See also {blusfani}
+See also {blusfani}, {ckuliki}, {sfani}
 ---
 ckunrtaksu fu'ivla 1 (en)
 $x_1$ is a yew (tree/plant) of species/variety $x_2$
@@ -50756,6 +50782,9 @@ cneparbi lujvo 2 (en)
 $x_1$ is the derivative of $x_2$ with respect to $x_3$.
 -n
 Cf. {sa'o}, {cmaci}.
+---
+cneska lujvo 1 (en)
+$x_1$ is iridescent as perceived by $x_2$ under conditions $x_3$.
 ---
 cni'odimi fu'ivla 1 (en)
 $x_1$ is a quantity/is made of neodymium [Nd].
@@ -57039,6 +57068,9 @@ $x_{1}$ is an excess of/too much of $x_{2}$ by standard $x_{3}$.
 -n
 Cloying (= {maldu'e}, {tolpu'adu'e}).  See also {bancu}, {banzu}, {ricfu}, {zmadu}.
 ---
+duksefa fu'ivla 1 (en)
+$x_1$ is fed up with $x_2$ (ka); $x_1$ is frustrated, tired of being/doing $x_2$ for so long or so many times.
+---
 dukseni fu'ivla 1 (en)
 $x_1$ (amount) is too high for $x_2$ to happen; $x_1$ is a property satisfied by a number/amount too high for $x_2$ to happen
 -n
@@ -57448,6 +57480,11 @@ $x_{1}$ is a do with moving $x_{2}$ with lowness reference $x_{3}$ with move ori
 dzini'ajinru lujvo 1 (en)
 $j_1=c_1$ (object/person) makes a deep dive beneath/below/under from $c_2$ (object/water surface) to depth $d_1$ in frame of reference $c_3=d_2$ by standard $d_3$, submerged in liquid $j_2$ .
 ---
+dzintara fu'ivla 1 (en)
+$x_1$ is a quantity of amber (type of resin) from source $x_2$.
+-n
+See also {ricyblu}.
+---
 dzip cmevla 3 (en)
 Antarctic Ocean.
 ---
@@ -57499,6 +57536,11 @@ dzizani fu'ivla 1 (en)
 $x_1$ is tares of species/variety $x_2$.
 -n
 see also {cicyrismi}
+---
+dzizifo fu'ivla 1 (en)
+$x_1$ is a jujube (genus Zizyphus) of species/breed $x_2$
+-n
+See also {altamru}, {frangula}, {tricu}.
 ---
 dzodu gismu [-dzo-] 2 (en)
 $x_1$ does, to $x_2$, $x_3$ (ka); $x_1$ causes itself and $x_2$ to be in relation $x_3$
@@ -61189,6 +61231,9 @@ $x_1$ is a bubble(foam-layer-ball) with material $x_2$
 -n
 See also {fomsle}
 ---
+fomslasi lujvo 1 (en)
+$x_1$ is some styrofoam.
+---
 fomsle lujvo 0 (en)
 $x_{1}$ is a cell with foam material $x_{2}$ with material in foam bubble $x_{3}$. (the, $x_{4}$ = fonmo2 (foam material) need not be a frothy substance).
 ---
@@ -61304,6 +61349,8 @@ $x_{1}$ is a quantity of/contains/is made of francium (Fr; Latin francium; atomi
 ---
 frangula fu'ivla 1 (en)
 $x_1$ is a buckthorn of species/variety $x_2$.
+-n
+See also {tricu}, {spati}.
 ---
 franguua fu'ivla 0 (en)
 $x_1$ is a fringe
@@ -62279,6 +62326,9 @@ Also upper; $x_3$ is generally some defined distance above a zero point/baseline
 ---
 galtu'e lujvo -1 (en)
 $x_{1}$ is a leg with has leg $x_{2}$.
+---
+galtuni fu'ivla 1 (en)
+$x_1$ is a tonsil/the tonsils of $x_2$.
 ---
 galtupcra lujvo 1 (en)
 $c_1=g_1$ is the lap of $t_2$.
@@ -64186,7 +64236,7 @@ $x_1$ pertains to Gujarati language/culture/history/geography in aspect $x_2$
 -n
 See also {indo}, {xindo}, {srito}.
 ---
-grukiui fu'ivla 2 (en)
+grukiui fu'ivla 1 (en)
 $x_1$ is a kiwifruit.
 ---
 grumlo lujvo 1 (en)
@@ -66762,6 +66812,9 @@ $x_1$ (text) is written in a dialect where every bridi has arguments expressed i
 -n
 Labels of roles: {di'o} - {sedi'o} for CONTAINER, {pa'u} - {sepa'u} for PART-WHOLE, {ra'i} - {sera'i} for CENTER-PERIPHERY, {sepu'e} - {vepu'e} - {tepu'e} for SOURCE-PATH-GOAL, {ra'a} for LINK, {mau} - {semau} for MORE-LESS, {gau} for PROTOTYPE, {ja'i} for the rules describing the semantic cases schema. To be used with {sei}. To use only for a given bridi without affecting child bridi the transformation 'SELBRI => SELBRI .ilki' can be used (as an alternative to using {sei}) thus putting {ilki} as the tertau of a newly formed selbri. See also {jo'au}, {ensi}, {esme}, {onga}.
 ---
+ilme fu'ivla 1 (en)
+$x_1$ is a/the ileum of $x_2$.
+---
 ilmismu fu'ivla 1 (en)
 $x_1$ is an ismu of $x_2$, having the same meaning, but with all places except the $x_3$-th (li/set) zi'o-deleted.
 -n
@@ -68122,10 +68175,10 @@ $x_1$ is a bazooka for use against $x_2$ by $x_3$.
 -n
 Cf. {janco}, {jakne}, {xarci}, {sorjaknykarce}.
 ---
-janka gismu 4 (en)
+janka gismu 3 (en)
 $x_1$ is a spider of species/variety $x_2$
 -n
-Synonym of {ankabuta}. See also {jukni}, {cmiju}, {jadji}, {ckopi}, {cinki}, {cumba}, {artopoda}.
+Synonym of {ankabuta}. See also {anka}, {jukni}, {cmiju}, {jadji}, {ckopi}, {cinki}, {cumba}, {artopoda}.
 ---
 janli gismu [-jal-] 100001 (en)
 $x_{1}$ collides with/crashes/bumps/runs into $x_{2}$.
@@ -68592,7 +68645,7 @@ $x_1$ is guarana (berry) of species/variety $x_2$
 -n
 see also {ckafi}, {tcati}, {ierbamate}
 ---
-jbakiui fu'ivla 1 (en)
+jbakiui fu'ivla 2 (en)
 $x_1$ is a kiwifruit (genus Actinidia) of species/breed $x_2$
 ---
 jbama gismu [-bam-] 100000 (en)
@@ -68940,7 +68993,7 @@ $x_{1}$ is a Lojbanic group/organization with role/purpose/function $x_{2}$.
 jbogu'a lujvo 0 (en)
 $x_{1}$ is a worker with Lojbanic-task $x_{2}$ with work goal  $x_{3}$.
 ---
-jbogu'e lujvo 2 (en)
+jbogu'e lujvo 3 (en)
 $x_1$ is Lojbanistan / Lojbanic country of people $x_2$
 ---
 jboia fu'ivla 2 (en)
@@ -69939,6 +69992,11 @@ jesystani lujvo 2 (en)
 $s_1$ is a thorn of plant/species $s_2$
 -n
 {stani} {jesni}
+---
+jesyvelmikce lujvo 1 (en)
+$x_1$ is acupuncture practiced on $x_2$ to treat $x_3$ by doctor $x_4$.
+-n
+See also {jesni}, {velmikce}.
 ---
 jesyzme lujvo 1 (en)
 $x_1$ is a cucumber [spiny melon/squash] of type $x_2$
@@ -71674,6 +71732,11 @@ duplicate top of the jo'au'i language stack.
 -n
 This obscure feature pushes the current language on the jo'au'i language stack, like a DUP on some RPN calculators.  {jo'au'inai} pops (removes) the language at the top of the stack.  Neither switches the language by themselves.  «jo'au'i jo'au …» is a call rather than switch to another language (like call vs jump in assembly), and «jo'au'inai jo'au lo galraipau» (if still in Lojban with a dialect that includes {jo'au'i}) pops back to the outer language.  {jo'au} sets (changes / mutates) the top of the stack; normally the top of the stack is the currently used language, so it is good practice to explicitly switch back to the top of the stack after it is done being manipulated.  See also: {bau'o} (language switch), {jo'au} (switch to language), {zoi'o} (quote and language switch).  Additionally, see also {jo'au'e} (shortcut to a push-call language switch (from «nenri»)), {jo'au'a} (shortcut to a pop back to outer language (from «bartu»)).
 ---
+jo'au'inai cmavo-compound 1 (en)
+removes top of the jo'au'i language stack
+-n
+see {jo'au'i}
+---
 jo'au'o cmavo BY1 1 (en)
 shift letterals to Lojban alphabet
 -n
@@ -72078,7 +72141,7 @@ $t_1=m_1$ is the intonation of sentence $j_1=m_2$ with characteristics $t_2=m_3$
 -n
 Cf. {jufra}, {tonga}, {morna}.
 ---
-jugbau lujvo 3 (en)
+jugbau lujvo 4 (en)
 $j_1=b_1$ is a Sinitic language used by $b_2$ to communicate $b_3$ (si'o/du'u).
 -n
 Refers to all languages in the Sino-Bai branch of Sino-Tibetan, including Old and Middle Chinese and possibly the Bai langauges. Not synonymous with "Mandarin" (use {ca'irjugbau} instead). See also {jungo}, {bangu}, {jugygu'e}, {djunguos}, {xa'anzu}.
@@ -74405,6 +74468,11 @@ $x_{1}$ (object/commodity/property/event) is costly/expensive/dear to $x_{2}$ by
 -n
 $x_1$ may be a specific object, a commodity (mass), an event, or a property; pedantically, for objects/commodities, this is {sumti}-raising from ownership of the object/commodity (= {poskargu} for unambiguous semantics).  See also {vamji}, {dirba}, {vajni}, {jdima}, {pleji}, {canja}, {jerna}, {jinga}, {jemna}, {sfasa}, {vecnu}.
 ---
+karjeni fu'ivla 1 (en)
+$x_1$ represents Karen/Kayin languages/cultures/ethnicities/geography in aspect $x_2$.
+-n
+See also {mi'anma}, {jgopomi}.
+---
 karkade fu'ivla 2 (en)
 $x_1$ is hibiscus of species/variety $x_2$.
 -n
@@ -76027,6 +76095,9 @@ See {ki'orbi}, {bitni}, {ki'orbitni}, {kirbibaitni}. // Series: {kirbibitni} {me
 kirbosu fu'ivla 1 (en)
 $x_1$ reflects the Cyprus island culture/nationality/language in aspect $x_2$
 ---
+kirca gismu 1 (en)
+$x_1$ is a shark of species $x_2$
+---
 kircaiu fu'ivla 1 (en)
 $x_1$ is a shark of species $x_2$
 -n
@@ -76266,6 +76337,11 @@ $g_1$ is $g_2$ siemens of electrical conductance (default is 1) by standard $g_3
 ---
 klapri lujvo 2 (en)
 $p_1$ is a track on $p_2$
+---
+klarictere fu'ivla 1 (en)
+$x_1$ is an earthquake of Richter magnitude $x_2$.
+-n
+See also {loisli}, {tumdesku}, {nuntumdesku}.
 ---
 klasazri lujvo 3 (en)
 $x_1=s_1=k_1$ drives $x_2=s_2=k_5$ to $x_3=k_2$ from $x_4=k_3$ via route $x_5=k_4$
@@ -77948,7 +78024,7 @@ discursive: however/but/in contrast.
 -n
 See also {karbi}, {dukti}, {nalpanra}.
 ---
-ku'i'a cmavo PA4 1 (en)
+ku'i'a cmavo PA4 0 (en)
 PA: blank/empty digit
 -n
 If included in a digit string, the string is interpreted as if it were not present/uttered at all; in subscripts/indices, if it is the only thing mentioned, the subscript/index is deleted as the quantity becomes that which would be denoted by all higher/shallower/previous levels of indexing: $t_{()} = t$, $t_{i_{()}} = t_i$. On its own, it means the empty digit; a string of only this digit produces the empty digit string of the given length; once evaluated, any string of only this digit produces the empty number. This word is useful for answering questions or simplifyig notation and otherwise repetitious statements. For example: "li so pi'i papa du li so xo so ju'u dau" ("9*11 = 9?9") may be answered with this word (technically, any string of length at least 1 which consists only of this digit would work). This word, in appropriate contexts, may be a target interpretation of {xo'e} and/or {xo'ei}; explicit restriction so that the intended digit cannot equal this one would clarify.
@@ -78046,6 +78122,11 @@ $x_1$ is a yew (genus Taxus) of species/strain $x_2$ with cones $x_3$.
 ---
 ku'urtuja fu'ivla 1 (en)
 $x_1$ is a thuja/arborvitae (genus Thuja) of species/strain $x_2$ with cones $x_3$.
+---
+ku'y cmavo BY 1 (en)
+letteral for q.
+-n
+synonym for {ky'y}.
 ---
 kubli gismu [-kub-] 100001 (en)
 $x_{1}$ is a cube/regular polyhedron/polygon of dimensions $x_{2}$ (def. 3), surfaces/sides $x_{3}$ (def. 6).
@@ -78722,6 +78803,11 @@ For example, if the selected arity is two (re ky'oi), then only {ko'a} and {ko'e
 ky'u cmavo UI3b 6 (en)
 newsworthiness focus marker: indicates the most newsworthy part of the clause.
 ---
+ky'y cmavo BY 1 (en)
+letteral for q.
+-n
+synonym for {ku'y}.
+---
 ky_bu bu-letteral BY* 2 (en)
 Letteral: “q” character
 -n
@@ -79015,7 +79101,7 @@ See also {ba'arlabyterbi'a}.
 labyxu'e lujvo 3 (en)
 $x_{1}$ is rose.
 -n
-Cf. {blabi}, {xunre}, {xunblabi}.
+Cf. {blabi}, {xunre}, {xunblabi}, {manxu'e}.
 ---
 labzilska lujvo 1 (en)
 $x_1$ is the abstract color white
@@ -81260,6 +81346,11 @@ veridical descriptor: the one(s) that really is(are) ...
 lo_drata_cu_muvdu_i_jo_lo_se_drata_cu_klama_fu_zi'o phrase 1 (en)
 six of one, half a dozen of the other
 ---
+lo_na_mrori'a_cu_tsazenri'a phrase 1 (en)
+what doesn't kill you makes you stronger
+-n
+see {mrori'a} (this isn't {catra} because only people {catra}; diseases and such can only {mrori'a}). {tsazenri'a} is {tsali} + {zenba} + {rinka}
+---
 lo_nu_crebi'o_cu_barda_nunli'u phrase 1 (en)
 it takes a long journey to become an expert; you learn something new every day.
 -n
@@ -83138,6 +83229,11 @@ x1 is ten thousand [10000; $10^4$] of x2 in dimension/aspect x3
 -n
 Cf. {grake}, {mitre}, {snidu}, {stero}, {delno}, {molro}, {kelvo}, {xampo}, {gradu}, {litce}, {merli}, {centi}, {decti}, {dekto}, {femti}, {gigdo}, {gocti}, {gotro}, {kilto}, {megdo}, {mikri}, {milti}, {nanvi}, {petso}, {picti}, {terto}, {xatsi}, {xexso}, {zepti}, {zetro}.
 ---
+manxu'e lujvo 1 (en)
+$x_1$ is maroon/burgundy/crimson (dark red).
+-n
+See also {manku}, {xunre}, {labyxu'e}.
+---
 manze'a lujvo 1 (en)
 $z_1$ becomes darker/darkens by amount $z_3$.
 -n
@@ -83147,6 +83243,11 @@ mapku gismu [-map-] 100000 (en)
 $x_{1}$ is a cap/hat/crown/helmet/piece of headgear [head-top garment] of material $x_{2}$.
 -n
 See also {taxfu}, {stedu}, {drudi}.
+---
+maplo gismu 1 (en)
+$x_1$ is a quantity of/is made of/contains marble $x_2$ from location $x_3$.
+-n
+See also:{rokci}
 ---
 mapni gismu 100000 (en)
 $x_{1}$ is a quantity of/contains/is made of cotton [type of fabric/material].
@@ -83304,7 +83405,7 @@ $x_1$ is malaria caused by Plasmodium species $x_2$.
 -n
 Cf. {blusfani}, {paludizm}.
 ---
-marmaro fu'ivla 2 (en)
+marmaro fu'ivla 1 (en)
 $x_1$ is a quantity of/is made of/contains marble from location $x_2$.
 -n
 A type-3 synonym of this word is {rokrmarmaro}.
@@ -83795,6 +83896,11 @@ Convert abstract predicate sumti back to predicate
 -n
 Has an inverse: {me'ei}. Essentially synonymous with {ckaji}. Differences: ckaji2 is unary whereas the me'au-predicate can have any arity; me'au is in ME.
 ---
+me'autu'a cmavo-compound 1 (en)
+Creates a bridi out of the sumti with meaning: there exists a [bridi].
+-n
+[ME*]
+---
 me'e cmavo BAI 100000 (en)
 cmene modal, 1st place (requires quote)           with name ...; so-called ...
 ---
@@ -84190,6 +84296,9 @@ Cf. {menli}, {certu}, {bebna}, {pensi}, {crexalbo}, {timne}
 mencti lujvo 4 (en)
 $c_1$ reads/watches/listens to/mentally consumes $c_2$.
 ---
+menda gismu -1 (en)
+$x_1$ is an almond of type $x_2$
+---
 mende gismu 0 (en)
 $x_{1}$ is a quantity of/contains/is made of mendelevium (Md; Latin mendelevium; atomic number 101).
 ---
@@ -84285,6 +84394,9 @@ $x_2$ need not be 'reverse'.
 ---
 mensku lujvo 1 (en)
 $x1=m2=c1$ thinks/[mentally says to oneself] $x2=c2$ (sedu'u/text/lu'e concept)
+---
+mentai lujvo 1 (en)
+$x_1$ (ka) is $x_2$'s personality.
 ---
 mentapiperita fu'ivla 1 (en)
 $x_1$ is a quantity of peppermint of species/strain $x_2$
@@ -84491,7 +84603,7 @@ $x_1$ is some methane/CH4/marsh gas/natural gas
 -n
 See {gapci}
 ---
-mevmi gismu [-mev-] 2 (en)
+mevmi gismu [-mev-] 1 (en)
 $x_1$ is savory/savoury/umami to observer $x_2$.
 -n
 See also {vrusi}, {krumami}, {titla}, {salni}, {slari}, {kurki}. Proposed rafsi: -mev-.
@@ -85615,10 +85727,10 @@ $x_3=f_1$, the exact direction, is unspecified. Cf. {mlana}, {farna}.
 mlaslu lujvo 1 (en)
 $x_1$ is the obliques (lateral muscles on the side of the abdomen) of $x_2$
 ---
-mlasra lujvo 2 (en)
-$x_1=s_1$ is the outrigger for supporting vehicles/canoes/boats/ships $x_2=s_2$ against force $x_3=s_3$
+mlasra lujvo 3 (en)
+$x_1=s_1$ is a lateral brace (outrigger, buttress, tieback) for supporting structure (vehicle) $x_2=s_2$ against force $x_3=s_3$.
 -n
-from {mlana} + {sarji} referred to the outrigger of any vehicle, not necessary a watercraft, or say, ship or boat
+Also "guy wire", "side strut", "shear wall", "side anchor", etc. See also {mlana}, {sarji}, {dinju}, {karce}, {bloti}.
 ---
 mlat cmevla 2 (en)
 Cat
@@ -88062,7 +88174,7 @@ $ci_1=cu_2$ is an American robin of variety $ci_2$
 -n
 Turdus migratorius. This is not the European robin.
 ---
-najysmela lujvo 1 (en)
+najysmela lujvo 2 (en)
 $x_1$ is a peach [fruit] of species/variety $x_2$
 -n
 Cf. {smela}
@@ -88625,6 +88737,9 @@ nalvidysince lujvo 1 (en)
 $x_1$ is a non-venomous snake of species/breed $x_2$
 -n
 See also {since}, {vidysince}, {kolburi}, {pitxona}, {jboia}, {sincrboua}, {ankonda}, {anrkonda}
+---
+nalvla lujvo 1 (en)
+$x_1$ means $x_2$ in language $x_3$ but is not a word
 ---
 nalvo'aba'ubinselba'u lujvo 0 (en)
 $x_{1}$ is an utterance.
@@ -91224,6 +91339,9 @@ $x_1$ (entity) is a nuance, minor distinction of $x_2$ (entity)
 -n
 See also {klesi}, {versiio}
 ---
+nu'au cmavo UI3A 1 (en)
+Discursive: presupposition marker.
+---
 nu'e cmavo COI 100000 (en)
 vocative: promise - promise release - un-promise.
 ---
@@ -92010,6 +92128,9 @@ digit/number: twenty (decimal 20).
 o cmavo A 100000 (en)
 logical connective: sumti afterthought biconditional/iff/if-and-only-if.
 ---
+o_zei_nai_bu bu-letteral 1 (en)
+letteral for sumti XOR
+---
 o'a cmavo UI1 100000 (en)
 attitudinal: pride - modesty/humility - shame.
 -n
@@ -92333,7 +92454,7 @@ $x_1$ (live being) manifests, supports its homeostasis in aspect $x_2$ (property
 -n
 See also {alma}, {divzi}.
 ---
-onai cmavo-compound A* 100002 (en)
+onai cmavo-compound A* 100001 (en)
 logical connective: sumti afterthought exclusive or; Latin 'aut'.
 ---
 onci fu'ivla 1 (en)
@@ -94422,7 +94543,7 @@ Color between yellow (={pelxu}) and green (={crino}).
 pelselkre lujvo 0 (en)
 $x_{1}$ is a hairy with hair location  $x_{2}$. (omit, $x_{3}$ = pelxu1 (yellow) = kerfa1 (hair)).
 ---
-pelsmela lujvo 1 (en)
+pelsmela lujvo 2 (en)
 $x_1$ is an apricot [fruit] of species/variety $x_2$
 -n
 Cf. {smela}
@@ -95938,6 +96059,11 @@ $x_1=p_2$ is available to $x_2=p_1$ for purpose / end $x_3=p_3$; $x_2$ using $x_
 -n
 See also: {selplicu'i} (available), {selcu'acu'i} (option), {selplifrika'e} (usable), {ifka'e}.  «-fe'e-» is an experimental rafsi for {ifka'e}.
 ---
+pliiafi fu'ivla 1 (en)
+$x_1$ is an aphid (superfamily Aphidoidea) of species/breed $x_2$.
+-n
+See also {spacivla}, {sakcinki}, {cinki}.
+---
 plijaspu lujvo 1 (en)
 $x_1$ is the copyright licence in accordance with which $x_2$ is released by author/owner $x_3$.
 ---
@@ -97113,6 +97239,8 @@ $x_1$ is uncontended/is unchallenged/faces no resistence about $x_2$
 ---
 proda'a lujvo 1 (en)
 $x_1$ struggles against $x_2$
+-n
+See also {fapro}, {damba}.
 ---
 profesore fu'ivla 1 (en)
 $x_1$ is a professor, a higher ranking for a teacher or faculty member at a college or university in field $x_2$
@@ -97697,7 +97825,7 @@ $x_1$ is bilinear filtering (process).
 -n
 See also: {puvycibli'iju'e}, {puvytolmanfyju'e}.
 ---
-puvytarga'i lujvo 1 (en)
+puvytarga'i lujvo 0 (en)
 $x_1$ is stellar evolution
 -n
 Cf. {tarci}, {kesyske}
@@ -99944,7 +100072,7 @@ $x_1$ is a lime(fruit/tree) of variety $x_2$.
 -n
 Cf. {crino}, {nimre}, {barda}, {pelnimre}, {najnimre}, {branimre}.
 ---
-ri'orsmela lujvo 1 (en)
+ri'orsmela lujvo 2 (en)
 $x_1$ is an almond [fruit] of species/variety $x_2$
 -n
 Cf. {smela}
@@ -109670,6 +109798,9 @@ See also {se}, {xukmi}, {terxu'i}.
 selxu'o lujvo 0 (en)
 $x_{1}$ is an Urdi aspect with Urdi $x_{2}$.
 ---
+selycinmrunge'unxro'anmro'inmlo'u lujvo 1 (en)
+$x_1$ feels bafflement and confusion $x_2$ due to encountering unfamilliar phonemes distant from or usage of phonemes in unusual ways for their language
+---
 selyla'a lujvo 0 (en)
 $x_{1}$ is a fastened with fasten $x_{2}$ with fastened to $x_{3}$ with fastener $x_{4}$.
 ---
@@ -111925,6 +112056,9 @@ $x_1$ resembles $x_2$ in color $x_3$
 -n
 $x_1$=skari$_1$=simsa$_1$, $x_2$=simsa$_2$, $x_3$=skari$_2$=jai-simsa$_3$. See {skari}, {simsa}, {ganseti}
 ---
+skata gismu 0 (en)
+$x_1$ is a ray [superorder Batoidea] of taxon $x_2$
+---
 skavrici lujvo 0 (en)
 $x_{1}$ is a miscellaneous.
 ---
@@ -112080,10 +112214,14 @@ $x_{1}$ is cord/cable/rope/line/twine/cordage/woven strands of material $x_{2}$.
 See also {cilta}, {jgena}, {marna}, {bikla}, {linsi}.
 ---
 skoripi fu'ivla 1 (en)
-$x_1$ is a scorpion.
+$x_1$ is a scorpion of species/breed $x_2$.
+-n
+See also {skorpiio}, {jukni}, {cumba}.
 ---
 skorpiio fu'ivla 1 (en)
-$x_1$ is a scorpion (arthropod)
+$x_1$ is a scorpion of species/breed $x_2$.
+-n
+See also {skoripi}, {jukni}, {cumba}.
 ---
 skosince lujvo 1 (en)
 $x_1$ is a vine snake of species/breed $x_2$.
@@ -113230,6 +113368,9 @@ $s_1$ is a forum for $c_1$ to discuss/talk about topic/subject $c_2$.
 -n
 Cf. {casnu}, {stuzi}, {snukarni}, {kibykarni}, {kibysnustu}
 ---
+snutcana lujvo 1 (en)
+$x_1$ is a channel in social network server $x_2$.
+---
 snuti gismu [-nut-] 100001 (en)
 $x_{1}$ (event/state) is an accident/unintentional on the part of $x_{2}$; $x_{1}$ is an accident.
 -n
@@ -113984,7 +114125,7 @@ $d_1$ is a dormitory (building/place) where people $x_2$ (complete mass) sleep.
 $x_1$ is from {dinju} and $x_2$ is invented but related to {sipna}$_1$. $x_2$ should be used for all the people; e.g. "mi se sorsipydi'u" incorrect speaking for yourself.
 ---
 sorska lujvo 1 (en)
-$sk_1$ is/appears to be colorful/many-colored as perceived/seen by $sk_3$ under conditions $sk_4$.
+$sk_1$ is/appears to be colorful/many-colored/multi-coloured as perceived/seen by $sk_3$ under conditions $sk_4$.
 -n
 Conditions may include lighting, background, etc. Cf. {so'i}, {skari}.
 ---
@@ -114167,6 +114308,8 @@ $x_{1}$ is an alone.
 ---
 spacivla lujvo 1 (en)
 $x_1$ is an aphid of genus/species $x_2$.
+-n
+See also {pliiafi}, {sakcinki}, {civla}.
 ---
 spacti lujvo 2 (en)
 $c_1$ is a herbivore eating plants $s_1=c_2$.
@@ -115446,6 +115589,8 @@ $x1=d1=s1$ is a bearing of material $x2=d2$, supporting $x3=s2$ against force/op
 ---
 srafanu fu'ivla 1 (en)
 $x_1$ is a radish of cultivar/variety $x_2$
+-n
+See also {brarapa}, {kobli}.
 ---
 srai'a fu'ivla 2 (en)
 $x_1$ belongs to our current domain of discourse, being relevant to the present context.
@@ -117247,7 +117392,7 @@ tafkoi lujvo 0 (en)
 $x_{1}$ is an edge with edged-garment $x_{2}$.
 ---
 taflu'imi'i lujvo 5 (en)
-$m_1=l_1$ is a laundry machine/washing machine for washing clothes $l_2=t_1$ of $t_2$, cleaning it of contaminant $l_3$ using liquid $l_4$.
+$m_1=l_1$ is a laundry machine/washing machine for washing clothes $l_2=t_1$, cleaning it of contaminant $l_3$ using liquid $l_4$.
 -n
 Intended to replace {taflumca'a}, which is imprecisely defined: per official gismu place structure, a washing machine is properly considered {minji} ("machine", a device which performs its function automatically, e.g. {lafmi'i} "elevator/lift") rather than {cabra} ("apparatus", a device which has some automatic/mechanical component but must be held or manipulated in some way while in use, e.g. {lafca'a} "jack").
 ---
@@ -117301,7 +117446,7 @@ taftcaci lujvo 1 (en)
 $tc_1$ is a clothing custom/fashion of $tc_2=ta_1$ under conditions $tc_3$ (era/region/occasion).
 ---
 tafxulca'a lujvo 2 (en)
-$x_1$ is an iron/flatiron (device for removing wrinkles from clothing)
+$c_1$ is an iron/flatiron (device for removing wrinkles from clothing) used for clothes $c_2=t_1=xu_1$.
 -n
 see also {xulgau}
 ---
@@ -117628,6 +117773,9 @@ Probably preferred for metaphorical siblings (over {bruna}). See also {dzena}, {
 tampopo fu'ivla 3 (en)
 $x_1$ is a dandelion of species/variety $x_2$.
 ---
+tamra gismu 0 (en)
+$x_1$ is a date [the fruit of the date palm] of variety $x_2$
+---
 tamseingu fu'ivla 1 (en)
 Target node $x_1$ and primary subject node $x_4$ belong to the same (single) strictly-directed, connected tree graph/network/hierarchy or are related by relation scheme $x_5$ such that $x_1$ has coordinates $(x_2, x_3)$ and $x_4$ has coordinates $(0, 0)$ according to the labelling scheme which is described in the notes hereof.
 -n
@@ -117647,6 +117795,11 @@ tamxri lujvo 2 (en)
 $m_1=t_2$ is a quantity of macaroni/penne/fusilli/shaped pasta in shape $t_1$ made from grains $m_2$.
 -n
 Cf. {grusko}, {grupu'o}.
+---
+tanbagyska lujvo 1 (en)
+$x_1$ is rainbow-coloured perceived by $x_2$ under conditions $x_3$.
+-n
+See also {sorska}, {tanbargu}, {skari}.
 ---
 tanbargu lujvo 4 (en)
 $b_1$ is a rainbow at location $b_2=t_2$, made of water droplets $b_3$.
@@ -122725,6 +122878,11 @@ $d_1$ (individual, mass) dances concert dance/performance dance to accompaniment
 tigdi'u lujvo 0 (en)
 $x_{1}$ is a building with building purpose -performance $x_{2}$.
 ---
+tiglo gismu 0 (en)
+$x_1$ is a quantity of/contains/is made of litharge $x_2$($PbO$)
+-n
+{kijgo},{cnisa}
+---
 tigni gismu [-tig-] 100001 (en)
 $x_{1}$ performs $x_{2}$ [performance] for/before audience $x_{3}$.
 -n
@@ -122742,6 +122900,11 @@ $x_3$ can be music, singing, dancing, acting etc; $x_4$ can be a panel, director
 ---
 tigygusta lujvo 0 (en)
 $x_{1}$ is a restaurant with restaurant cuisine $x_{2}$ with restaurant customer-performance audience $x_{3}$ with performance $x_{4}$.
+---
+tigyku'a lujvo 1 (en)
+$k_1$ is an auditorium for $t_1$ to perform $t_2$.
+-n
+See also {dracydi'u}, {tigni}, {kumfa}.
 ---
 tigypre lujvo 0 (en)
 $x_{1}$ is a perform-person with performance $x_{2}$ with performance audience $x_{3}$.
@@ -126995,6 +127158,11 @@ Synonym: {cu'uxna}.
 uy cmavo BY 3 (en)
 letteral for the u semi-vowel, sometimes written as ŭ
 ---
+uy'y cmavo BY 1 (en)
+letteral for w.
+-n
+synonym for {vu'y}., {vy'y}.
+---
 uzba fu'ivla 1 (en)
 $x_1$ (du'u) is news, new information for cognizer $x_2$.
 -n
@@ -128918,6 +129086,9 @@ $x_1$ pertains to four-dimensional space in aspect $x_2$; $x_1$ is four-dimensio
 -n
 cf. {vi'imde}, {vi'amde}, {vi'umde}.
 ---
+vi'enrinsa lujvo 1 (en)
+$x_1$ welcomes $x_2$ to place $x_3$.
+---
 vi'ertarci lujvo 1 (en)
 $t_1$ is a guest star with stellar properties $t_2$
 -n
@@ -129590,6 +129761,9 @@ vlali'i lujvo 4 (en)
 $l_1$ is a line of text defined by set of words/string $l_2$ meaning $x_3=v_2$ in language $x_4=v_3$.
 -n
 See also {valsi}, {linji}, {lerpinsle}, {jufra}, {jufmei}, {vlagri}, {pempau}
+---
+vlali'i_fa'o phrase 1 (en)
+Look, a linesadcabsjodcjhasijdgjcinsajdhgshmjciscanhjcidasnhhijcsaucghanjinhshcbsacuihncb
 ---
 vlali'ifa'o lujvo 1 (en)
 $x_1$ (se'e?) is a line terminator (eg \n, CRLF, ...) of file(s) $x_2$
@@ -130700,6 +130874,11 @@ The binary choice of "VUhO or no VUhO" in the official grammar makes it impossib
 vu'u cmavo VUhU1 100001 (en)
 n-ary mathematical operator: minus; subtraction operator; [(((a - b) - c) - ...)].
 ---
+vu'y cmavo BY 1 (en)
+letteral for w.
+-n
+synonym for .{uy'y}., {vy'y}.
+---
 vubla gismu [-vul-] 1 (en)
 $x1$ pertains/is related to/reflects (the) weak nuclear force [fundamental interaction] in manner/with properties/in state/with realization $x2$, coupling to $x3$ in manner/with strength $x4$
 -n
@@ -130907,7 +131086,7 @@ Denotes imaginary/roleplaying actions and events. Serves much the same purpose a
 xa'o cmavo ZAhO 10 (en)
 opposite of za'o: event contour: refers to the portion of the event which occurs before the natural beginning; starting too early before ...; <----.
 ---
-xa'oi cmavo UI3b 2 (en)
+xa'oi cmavo UI3b 3 (en)
 already; too early than expected;
 -n
 see also: {za'oi}, {xa'o}, {mo'a re'u}
@@ -132370,7 +132549,7 @@ mekso clausal referent bracket initializer
 -n
 Works with words of selma'o NOIhA. Within a mekso expression, any sequence of words/any subexpression between this word and the (immediate/very) next unmatched member of selma'o NOIhA are consolidated into (one whole and indivisible (for the sake of the clause) entity which acts as reference of the clause introduced by the same member of NOIhA, thus overriding the default attachment of NOIhA cmavo to the word immediately preceding them in a mekso expression. A member of NOIhA is considered "unmatched" if and only if the number of intervening additional uses of this word is less than or equal to the number of members of NOIhA uttered after the usage of this word being considered. The bracketed expression is considered to be a whole and single unit that can only be referenced together and in its single entirety; the bracketed expression is considered to be formal and remains unevaluated for the purposes of the reference/clause- thus, any reference to its evaluated result must be made by modifying {ke'a}. See also: {noi'a}, {poi'a}.
 ---
-xe'e cmavo PA4 [-xe'e-] 5 (en)
+xe'e cmavo PA4 [-xe'e-] 4 (en)
 digit/number: any/non-specific referent; modifies quantifier to indicate that it is not important what the specific members of the referential set are
 -n
 Note: {ro} is preferred if you are merely saying that the predicate is true for all referents ("Anyone can do this"), rather than saying something like "Choose any two apples". // (xe'e pa prenu) = "any one person / one non-specific person", ({xe'enai} pa prenu) = "one specific person". See {itca}, {steci}, {su'anai}, {su'ero}, {te'i'o}
@@ -132972,6 +133151,11 @@ $x_1=b_1$ is the Hindi language used by $b_2$ to communicate $b_3$
 -n
 Cf. {xindo}, {bangu}, {banxe'inu}.
 ---
+xinbrasinjabu fu'ivla 1 (en)
+$x_1$ is a giant Indian squirrel (Ratufa indica) of subpecies/breed $x_2$.
+-n
+See also {xindo}, {barda}, {sinjabu}.
+---
 xince gismu 0 (en)
 $x_{1}$ is an Ginseng of species/strain $x_{2}$.
 -n
@@ -133210,6 +133394,11 @@ xivgau lujvo 3 (en)
 $x_1$ heals $x_2$ of injury/ailment $x_3$ (transitive); $x_1$ is a healer/medic
 -n
 See also {xilva}, {mikce}.
+---
+xizgu gismu 0 (en)
+$x_1$ is a jujube[fruit] of species/strain $x_2$.
+-n
+{plise} {grute}
 ---
 xlabu'u lujvo 0 (en)
 $x_{1}$ is a bad-cloth with cloth material $x_{2}$ with find bad $x_{3}$ with badness standard $x_{4}$.
@@ -134114,7 +134303,7 @@ Cf. {sutri'a}, {selfusra}.
 xumtau lujvo 0 (en)
 $t_1$ is a chemical compound of $t_2$ and $t_3$.
 ---
-xumxeroi fu'ivla 2 (en)
+xumxeroi fu'ivla 3 (en)
 $x_1$ is a quantity of heroin of purity $x_2$.
 -n
 See also {xukmi}, {morfina}, {opciiu}, {micyxu'i}.
@@ -134194,7 +134383,7 @@ Includes radio and microwave radiation, as well as infrared (sensu stricto; a.k.
 xunsauai fu'ivla 1 (en)
 $x_1$ is a red color.
 ---
-xunsmela lujvo 1 (en)
+xunsmela lujvo 2 (en)
 $x_1$ is a cherry [berry] of species/variety $x_2$
 -n
 Cf. {smela}
@@ -134357,6 +134546,11 @@ y'y_zei_sance zei-lujvo 1 (en)
 $x_1$ is a voiceless glottal fricative sound produced by $x_2$.
 -n
 Synonyms: {a'asnce}, {a'asnce}.
+---
+y'y'y cmavo BY 1 (en)
+letteral for h.
+-n
+synonym for {xy'y}.
 ---
 y'y_bu bu-letteral BY* 3 (en)
 letteral for "h" character
@@ -134745,7 +134939,7 @@ $x_1$ is really really excellent/awesome in property $x_2$
 zanzara fu'ivla 2 (en)
 $x_1$ is a mosquito (insect of family Culicidae) of taxon $x_2$
 -n
-See also {sfani}, {cinki}
+See also {sfani}, {cinki}, {ckuliki}, {blusfani}.
 ---
 zarbaija fu'ivla 2 (en)
 $x_1$ reflects Azerbaijani/Azeri/Azeri Turkish culture/nationality/language in aspect $x_2$.
@@ -136564,7 +136758,7 @@ $x_{1}$ is purple/violet [color adjective].
 -n
 See also {skari}, {blabi}, {xekri}, {kandi}, {carmi}, {nukni}, {blanu}, {xunre}.
 ---
-zirsmela lujvo 1 (en)
+zirsmela lujvo 2 (en)
 $x_1$ is a plum [fruit] of species/variety $x_2$
 -n
 Cf. {smela}
@@ -137376,8 +137570,8 @@ $x_{1}$ (object/event) is at/attending/present at $x_{2}$ (event/location).
 -n
 [refers to a nonce location for an object/activity that is mobile]; (cf. especially {stuzi} for an inherent/inalienable location, {jbini}, {nenri}, {se} {vasru}, {cpana}, {diklo}, {jibni}, {cabna}, {lamji}, {tcini}, {xabju}, {jmive}, {jundi}, {vitke})
 ---
-zvavrici lujvo 1 (en)
-$x_1$ are scattered
+zvavrici lujvo 2 (en)
+$x_1$=$v_1$=$z_1$ is miscellaneous in property of being at a place; $x_1$ is scattered
 ---
 zvidiri fu'ivla 1 (en)
 $x1$ pertains to late Upper Paleolithic Swiderian technological industry/culture/know-how of period and location (specifics) $x2$ in properties $x3$
@@ -140829,7 +141023,7 @@ $x_1$ feels the taste $x_2$
 smani gismu 1 (en-simple)
 $x_1$ is a monkey or ape of species $x_2$
 ---
-smela gismu 3 (en-simple)
+smela gismu 4 (en-simple)
 $x_1$ is a plum/peach/cherry/apricot/almond/sloe fruit of species/variety $x_2$
 ---
 smoka gismu [-smo-] 1 (en-simple)
@@ -142043,6 +142237,11 @@ anji'i fu'ivla 1 (jbo)
 $x_1$ zukte lo ka ce'u curmi lo nu $x_1$ co'u jinvi ja krici lo du'u $x_1$ na ckaji $x_2$ kei noi ke'a na jetnu ku'o gi'e co'a jinvi ja krici lo du'u $x_1$ ckaji $x_2$ kei noi jetnu
 -n
 srana fa zo {jinvi} .e zo {krici} .e zo {randa} .e zo {stace} .e zo {curmi} .e zo {jetnu}
+---
+anka fu'ivla 1 (jbo)
+$x_1$ jukni $x_2$ fi’o veljutsi la’o lu Araneae lu
+-n
+tortai zo {ankabuta} .i srana zo {jukni} .e zo {cmiju} .e zo {ckopi} .e zo {cinki} .e zo {cumba} .e zo {artropoda}
 ---
 ankonda fu'ivla 1 (jbo)
 $x_1$ nalvidysince $x_2$ fi’o seljutsi la’e zoi lu Eunectes lu
@@ -146057,6 +146256,9 @@ $x_1$ zmadu lo banzu $x_2$ ma'i $x_3$ .i $x_1$ zmadu lo mansa be $x_3$ bei $x_2$
 -n
 {banzu}, {zmadu}; {du'e}
 ---
+duksefa fu'ivla 1 (jbo)
+$x_1$ se fanza lo nu $x_1$ du'e roi lifri $x_2$
+---
 dukseni fu'ivla 1 (jbo)
 $x_1$ banzuni lo nu $x_2$ narfau
 ---
@@ -146442,7 +146644,7 @@ nalylogji jonma'o .i te jorne le li'erla'i le se li'erla'i ja'e lo panra remei
 facfau lujvo 1 (jbo)
 $x_1$ fasnu gi'e se facmu'e
 ---
-facki gismu [-fak-fa'i-] 1 (jbo)
+facki gismu [-fak-fa'i-] 2 (jbo)
 $x_1$ co'a djuno $x_2$ boi $x_3$ .i $x_1$ binxo lo djuno be $x_2$ bei $x_3$ .i cfari fa lo nu $x_1$ djuno $x_2$ boi $x_3$
 -n
 {djuno} .i {binxo} .i {cfari}
@@ -146480,6 +146682,11 @@ faktumli'u lujvo 1 (jbo)
 $x_1$ litru $x_2$ noi ke'a tumla ku'o $x_3$ gi'e facki $x_4$
 -n
 {facki} {tumla} {litru}
+---
+falkrokora fu'ivla 1 (jbo)
+$x_1$ jaucpi $x_2$ fi’o terjutsi la’o lu Phalacrocoracidae lu
+-n
+srana zo {anxinga}, {sulmoru}, {fregata}, {cipni}.
 ---
 falnu gismu [-fan-] 1 (jbo)
 $x_1$ bukpu ja balre tutci lo ka se danre $x_2$ noi brife ja flecu ku'o gi'e benji lo bapli $x_3$ noi marce ja matra
@@ -146596,6 +146803,11 @@ farvi gismu [-fav-] 1 (jbo)
 $x_1$ cenba co'u lo nu $x_1$ du $x_2$ kei co'a lo nu $x_1$ du $x_3$ kei ca'o lo nu $x_1$ du $x_4$
 -n
 {cenba}; {co'u}; {co'a}; {ca'o}
+---
+faslo gismu 1 (jbo)
+$x_1$ is a bean (Phaseolus) of type $x_2$.
+-n
+More specific than {dembi}: peas, lentils and so on are {dembi}, but not {faslo}. A {faslo} can be a common bean (like a kidney bean), a lima bean, or arguably also [from the related genus Vigna] an azuki bean or a cowpea.
 ---
 fasnu gismu [-fau-] 2 (jbo)
 $x_1$ zasti gi'e bridi
@@ -147039,6 +147251,11 @@ foi cmavo FOI 1 (jbo)
 fa'orma'o zo tei
 -n
 {fa'orma'o}; {tei}
+---
+foinkopte fu'ivla 1 (jbo)
+$x_1$ jacneidzu cipni $x_2$ fi’o terjutsi la’o lu Phoenicopteridae lu
+-n
+srana zo {kaidzburi} .e zo {fagycpi} .e zo {cipni}
 ---
 folcu gismu 2 (jbo)
 $x_1$ simlu $x_2$ je ku'i na ckaji $x_2$
@@ -148041,6 +148258,14 @@ $x_1$ stuzi lo nu $x_2$ noi cidja cu se vecnu ja se sabji fi $x_3$ gi'e se citka
 -n
 {stuzi}; {cidja}; {vecnu}; {sabji}; {citka}; {barja}
 ---
+gusxra lujvo 1 (jbo)
+$x_1$ is a photograph showing $x_2$, taken by $x_3$.
+---
+gusxradzo lujvo 1 (jbo)
+$x_1$ takes $x_2$, a photo of $x_3$.
+-n
+see {gusxra}. synonym {kacmydzo}
+---
 gusybatke lujvo 1 (jbo)
 $b_1$ batke $b_2$ fo $b_4$ fi lo nu lo no'a ku jitro $g_3$ po'u lo gusni
 ---
@@ -148513,7 +148738,7 @@ $x_1$ pagbu $x_2$ gi'e te jorne lo jimca lo ralju pagbu be lo xadni
 janka gismu 1 (jbo)
 $x_1$ jukni $x_2$ fi'o veljutsi la'e zoi lu Araneae lu
 -n
-mitsmuvla zo {ankabuta} .i srana zo {jukni} .e zo {cmiju} .e zo {jadji} .e zo {ckopi} .e zo {cinki} .e zo {cumba} .e zo {artopoda}
+mitsmuvla zo {ankabuta} .i srana zo {jukni} .e zo {anka} .e zo {cmiju} .e zo {jadji} .e zo {ckopi} .e zo {cinki} .e zo {cumba} .e zo {artopoda}
 ---
 janli gismu [-jal-] 1 (jbo)
 $x_1$ binxo lo lamji be $x_2$
@@ -149878,6 +150103,11 @@ $x_1$ pixra $x_2$ boi $x_3$ boi $x_4$ se pi'o lo kacma
 -n
 {kacma} {pixra}
 ---
+kacmyzu'e lujvo 1 (jbo)
+$x_1$ takes picture $x_2$.
+-n
+probably better as {kacmydzo} (-dzo- is {dzodu}, cf {ka'adzo}) since this doesn't have the frame of zukte
+---
 kadno gismu 1 (jbo)
 $x_1$ ckini lo kulnu ja bangu ja cecmu ja natmi pe lo gugdecu'a $x_2$
 -n
@@ -149925,6 +150155,11 @@ kaidza lujvo 1 (jbo)
 .i lo ka kaidza cu ka ko'a ko'e ce'ai vei mo'e ko'a goi $x_1$ da zo'u da me'au ko'e goi $x_2$
 -n
 .i selbri fi'o smuni zo'e ne zo da .i mu'a go li ro kaidza lo ka ce'u broda gi ro da zo'u da broda .i zo kaidza mintu zo {dzadza}
+---
+kaidzburi fu'ivla 1 (jbo)
+$x_1$ jirsu’u cipni $x_2$ fi’o terjutsi la’o lu Podicipedidae lu
+-n
+srana zo {foinkopte} .e zo {cipni}
 ---
 kaikla lujvo 1 (jbo)
 $x_1$ klama lo stuzi poi bu'u ke'a $x_1$ ckaji $x_2$ .i $x_1$ zukte lo ka klama lo stuzi kei lo nu bu'u ri $x_1$ ckaji $x_2$
@@ -150190,10 +150425,10 @@ $x_1$ rango $x_2$ lo ka se pilno $x_2$ lo ka viska
 -n
 {rango}; {pilno}; {viska}
 ---
-kanpe gismu 1 (jbo)
+kanpe gismu 2 (jbo)
 $x_1$ sruma ja jinvi lo du'u lo nu $x_2$ ba fasnu cu lakne gi'e la'erlai $x_3$
 -n
-srana fa zo {pacna} .e zo {sruma} .e zo {lakne}
+srana fa zo {pacna} .e zo {jinvi} .e zo {sruma} .e zo {lakne}
 ---
 kanro gismu [-ka'o-] 1 (jbo)
 $x_1$ se tcini lo ka lo xadni ja menli be ce'u cu tolpo'u gi'e vlipa .i $x_1$ na'e bilma
@@ -151491,7 +151726,7 @@ latxli lujvo 1 (jbo)
 $x_1$ nixli gi'e ckaji su'o se ckaji be lo'e mlatu
 ---
 lau cmavo LAU 1 (jbo)
-tcita le se li'erla'i lerfu le du'u sinxa le du'u ri te pandi gi'a steci sinxa
+tcita le cfola'i lerfu le du'u sinxa le du'u ri te pandi gi'a steci sinxa
 -n
 {terpandi}
 ---
@@ -152876,7 +153111,7 @@ simsa fa zo {amnadiia}
 mleca gismu [-mec-me'a-] 2 (jbo)
 $x_1$ lidne $x_2$ lo porsi be $x_3$
 -n
-$x_1$ se {zmadu} $x_2$ $x_3$ .i srana zo {jdika} .e zo {lidne} .e zo {cmalu}
+$x_1$ se {zmadu} $x_2$ $x_3$ .i ji'a srana zo {lidne} .e zo {milxe} .e zo {dzuli} .e zo {jdika}
 ---
 mledi gismu [-led-] 1 (jbo)
 $x_1$ pavyselsle spati $x_2$ gi'e se fusra je parji $x_3$
@@ -155327,6 +155562,9 @@ pixra gismu [-pir-xra-] 1 (jbo)
 $x_1$ krati $x_2$ lo ka se jvinu kei gi'e se finti $x_3$ gi'e marji $x_4$
 -n
 {krati}; {jvinu}; {finti}; {marji}; {skina}; {prina}; {ciska}; {larcu}
+---
+pizdo gismu 0 (jbo)
+$x_1$ is a pea of type $x_2$.
 ---
 placazgau lujvo 1 (jbo)
 $x_1$ gasnu $x_2$ noi pu se platu
@@ -157818,6 +158056,11 @@ $x_1$ cmalu ja norbra ronte je cu jutlei la'oi Sciuridae
 -n
 le ti valsi cu smuganra je cu kuspe lo ji'a si'o {marmota} mu'a .i smudu'i la'a zo {sinjabu} (to va'o lo du'u zo sinjabu na smuganra mleca je cu sinxa tu'a lo po'o cmalu singi pe mu'u lo tricu xabju toi) .i .e'u datca di'e: {ronte}, {ratcu}, {smacu}, {marmota}
 ---
+sinjabu fu'ivla 1 (jbo)
+$x_1$ ronte $x_2$ fi’o terjutsi la’o lu Sciuridae lu
+-n
+xe’e cmima be la’oi Sciuridae bei mu’u xo’e cpana ja cnita xabju be lo tumsfe .i srana zo {ricyratcu} .e zo {marmota} .e zo {egnama} .e zo {ronte} .e zo {mabru}
+---
 sinma gismu [-si'a-] 1 (jbo)
 $x_1$ cinmo lo zabna $x_2$ .i $x_1$ jinvi lo du'u $x_2$ banli
 -n
@@ -158861,6 +159104,11 @@ $x_1$ simxu le ka $x_2$ sumji ce'u ce'u
 sukckape lujvo 1 (jbo)
 $x_1$ suksa gi'e ckape $x_2$
 ---
+suksa gismu [-suk-] 1 (jbo)
+$x_2$ mokca lonu $x_1$ cenba $x_3$
+-n
+srana zo {mokca} .e zo {cenba} .e zo {ranji} .e zo {spaji}
+---
 sukydesku lujvo 1 (jbo)
 $x1$ desku $x2$ noi suksa
 ---
@@ -158928,6 +159176,16 @@ $x_1$ brife $x_2$ noi ke'a stuna ku'o $x_3$
 ---
 sundara fu'ivla 1 (jbo)
 $x_1$ melbi zi'o zi'o zi'o
+---
+sunga gismu [-sug-] 1 (jbo)
+$x_1$ spati $x_2$ noi cmima la'o zoi. Allium Sativum .zoi
+-n
+srana zo {sluni} .e zo {balji}
+---
+sunla gismu [-sul-] 1 (jbo)
+$x_1$ kerfa $x_2$ noi danlu ku'o gi'e se sarlu
+-n
+srana zo {kerfa} .e zo {lanme} .e zo {bukpu} .e zo {kosta}
 ---
 surbi'ova'u lujvo 1 (jbo)
 $x1$ vasxu gi'e binxo lo surla $x2$
@@ -159106,6 +159364,11 @@ $x_1=b_1=t_2$ binxo loka du $x_2=b_2=t_2$ kei setai lonu lo tarmi be $x_1$ cu bi
 -n
 ko catlu fu'oiji'a zo {seltaidunbi'o}
 ---
+tamca gismu 1 (jbo)
+$x_1$ spati $x_2$ noi cmima la'o zoi. Solanum lycopersicum .zoi
+-n
+srana zo {patlu} .e zo {mlongena} .e zo {kapsi}
+---
 tamcydakfu lujvo 1 (jbo)
 $d_1$ dakfu lo'e tamcygrute ku $d_3$
 -n
@@ -159160,6 +159423,11 @@ $x_1$ parbi lo rajyjudri be ko'a lo pinjudri be ko'a noi se vasru lo cukla poi s
 -n
 {parbi}; {rajyjudri}; {pinjudri}; {vasru}; {cukla}; {midju}; {jganu}; {tersei}; {pinta}; {manri}
 ---
+tanko gismu 1 (jbo)
+$x_1$ spati $x_2$ noi cmima la'oi Nicotiana
+-n
+srana zo {sigja} .e zo {marna}
+---
 tankoi lujvo 1 (jbo)
 $x1$ korbi lo tsani be $x2$
 ---
@@ -159196,10 +159464,20 @@ $x_1=s_1=d_1$ stapa lo loldi lo jamfu be $x_1=s_1=d_1$ .i $x_1=s_1=d_1$ cu dansu
 -n
 .i {stapa} {dansu}
 ---
+tarbi gismu 1 (jbo)
+$x_1$ panzi $x_2$ noi fetsi ku'o .e $x_3$ noi nakni .ije $x_1$ pu'o jbena $x_2$
+-n
+srana zo {panzi} .e zo {rorci} .e zo {jbena} .e zo {gutra} .e zo {sovda} .e zo {tsiju}
+---
 tarci gismu [-tar-] 1 (jbo)
 $x_1$ se kensa gi'e te gusni gi'e se steci $x_2$
 -n
 {kensa} .i {gusni} .i {steci}
+---
+tarla gismu 1 (jbo)
+$x_1$ viknu gi'e manku gi'e snipa gi'e rarna gi'e tabno gi'e se cpacu fi $x_2$ noi tumla .ije $x_1$ zmadu lo ctile loka viknu
+-n
+srana zo {ctile} .e zo {kolme} .e zo {snipa}
 ---
 tarlyla'u lujvo 1 (jbo)
 $l_1$ lalxu sema'e loi tarla
@@ -159781,6 +160059,11 @@ $x_1$ ricfu lo tcila be $x_1$
 -n
 {tcila}; {ricfu}
 ---
+tilju gismu [-tij-] 1 (jbo)
+$x_1$ mutce loka se junta kei $x_2$
+-n
+$x_1$ to'e {linto} $x_2$ .i ji'a srana zo {junta}
+---
 timne gismu 2 (jbo)
 $x_1$ mencre $x_2$ .i $x_1$ to'e bebna
 -n
@@ -159788,6 +160071,11 @@ selsmudu'i zo {mencre}
 ---
 timske lujvo 1 (jbo)
 $x_1=s_1$ saske lo si'o tcima ku $x_2=s_3$
+---
+tinbe gismu [-tib-] 1 (jbo)
+$x_1$ zukte $x_2$ noi te minde $x_1$ $x_3$
+-n
+srana zo {minde} .e zo {javni} .e zo {randa}
 ---
 tinci gismu 1 (jbo)
 $x_1$ ranti jinme cmuxu'i gi'e runme va'o lo glare milxe gi'e simsa lo rijno lo ka skari je gusycai gi'e se sinxa zo'oi Sn
@@ -159802,6 +160090,11 @@ $k_1$ kakne lo nu tirna ku $k_3$
 tinmlu lujvo 1 (jbo)
 $x_1$ simlu $x_2$ $x_3$ poi tirna $x_1$ vo'o ku'o $x_4$
 ---
+tinsa gismu 1 (jbo)
+$x_1$ mutce loka semri'u loka krobi'o lonu $x_3$ danre $x_1$ fa'a $x_2$
+-n
+$x_1$ to'e {linxo} $x_2$ $x_3$ .i ji'a srana zo {krobi'o} .e zo {jdari} .e zo {torni}
+---
 tiptiuitce fu'ivla 1 (jbo)
 $x_1$ recyctispa $x_2$ fi’o jutsi la’e zoi lu Dionaea muscipula lu
 -n
@@ -159811,6 +160104,11 @@ tirna gismu [-tin-] 1 (jbo)
 $x_1$ ganse $x_2$ lo'e kerlo be $x_1$ boi $x_3$
 -n
 {kerlo} {ganse}
+---
+tirse gismu [-tir-] 1 (jbo)
+$x_1$ grusi jinme gi'e maksi gi'e ka'e fusra gi'e ka'e te zbasu lo gasta
+-n
+srana zo {jinme} .e zo {gasta} .e zo {furtirse}
 ---
 tirxu gismu 1 (jbo)
 $x_1$ bramlatu $x_2$ noi jutsi la'o jutsi Panthera tigris jutsi gi'e se krasi xadzo gi'e burpelxu gi'e se sriba'a lo xekri
@@ -159993,6 +160291,11 @@ toldarsygau lujvo 1 (jbo)
 $x_1$ to'e darsygau $x_2$ boi $x_3$
 -n
 {to'e} {darsygau}; {e'enai}
+---
+toldi gismu [-tod-] 1 (jbo)
+$x_1$ cinki $x_2$ noi cmima la'oi Lepidoptera
+-n
+srana zo {cinki} .e zo {sfani}
 ---
 toldicra lujvo 2 (jbo)
 $x_1$ to'e dicra $x_2$ boi $x_3$ .i $x_2$ ve denpa $x_1$ .i $x_1$ rinka lo krefu be le nu $x_2$ cfari
@@ -160222,11 +160525,21 @@ $x_1$ to'e zdile $x_2$ boi $x_3$
 -n
 .e'u ko tcidu la'e zo {to'e} .e zo {zdile} .e lu {u'inai} li'u
 ---
+tonga gismu [-tog-to'a-] 1 (jbo)
+$x_1$ nu $x_3$ cupra lo sance boxna be fu $x_2$
+-n
+srana zo {boxna} .e zo {zgike} .e zo {sance}
+---
 torbrato'a lujvo 1 (jbo)
 $x1$ tonga lo barda $x2$ gi'e tordu
 ---
 tordu gismu [-tor-to'u-] 1 (jbo)
 $x_1$ cmalu $x_2$ noi brarai cimde $x_1$ ku'o $x_3$
+---
+torni gismu [-ton-to'i-] 1 (jbo)
+$x_2$ rinka lonu lo pagbu be $x_1$ cu carna fi lo fardukti be lo te carna be fi lo drata pagbu be $x_1$
+-n
+srana zo {krobi'o} .e zo {trati} .e zo {linxo} .e zo {carna}
 ---
 torsipna lujvo 1 (jbo)
 $x1$ sipna ze'i lo tordu
@@ -161781,7 +162094,7 @@ tcita lo selbrisle le du'u le pamoi sumti cu simbasti le mumoi sumti
 -n
 {se}, {te}, {ve}, {jai}
 ---
-xe'e cmavo PA4 [-xe'e-] 1 (jbo)
+xe'e cmavo PA4 [-xe'e-] 0 (jbo)
 tcita le se cusku lo du'u la'e ri na'e itca
 -n
 srana fa zo {itca} jo'u zo {steci} jo'u lu {su'anai} li'u
@@ -162072,7 +162385,7 @@ $x_1$ poi xarci $x_2$ $x_3$ cu cecla $x_4$ poi jinme ra'u vau $x_5$ poi xukmi ra
 -n
 ji'a zgana zo {celgunta} .i zbasu fi zo {xukmi} ce'o zo {jinme} ce'o zo {cecla} ce'o zo {xarci}
 ---
-xumxeroi fu'ivla 2 (jbo)
+xumxeroi fu'ivla 3 (jbo)
 $x_1$ xukmi fi $x_2$ gi'e simsa lo morfina lo selstura gi'e selkra lo .opciiu makpapi .i $x_1$ na'o selpli fi tu'a lo mengafxu'i fi lo nu jai gau camgei kei gi'e ji'a selpli lo nu xivgau fi lo nuncro kei gi'e flatoldra bu'u so'i gugde
 -n
 srana zo {xukmi} .e zo {morfina} .e zo {opciiu} .e zo {micyxu'i}
@@ -162717,9 +163030,9 @@ $x_1$ skari lo mixre be lo blanu jo'u lo xunre
 {skari}; {blanu}; {xunre}
 ---
 zmadu gismu [-zma-mau-] 2 (jbo)
-$x_1$ se lidne $x_2$ lo porsi be $x_3$
+$x_1$ jicfo $x_2$ lo porsi be $x_3$
 -n
-$x_1$ se {mleca} $x_2$ $x_3$ .i srana zo {zenba} .e zo {lidne} .e zo {barda}
+$x_1$ se {mleca} $x_2$ $x_3$ .i ji'a srana zo {jicfo} .e zo {mutce} .e zo {traji} .e zo {zenba}
 ---
 zmaduje fu'ivla 2 (jbo)
 $x_1$ zmadu $x_2$ fi $x_3$ noi lo jai fa xi mo'e $x_4$ (to du li pa .a li re toi) no'a cu ca'a ckaji ke'a ma'i $x_5$
@@ -162811,6 +163124,9 @@ zoi cmavo ZOI 1 (jbo)
 tcita le se li'erla'i ke naljbo selsku noi pa lojbo valsi ke'a krasi gi'e fanmo ku'o le du'u sinxa vo'e
 -n
 {naljbo} {selsku} {sinxa}
+---
+zomde gismu [-zom-zo'e-] 1 (jbo)
+me'au tu'a $x_1$ po $x_2$ lu'u
 ---
 zu cmavo ZI 1 (jbo)
 fi'o barda temci be le fasnu bei le manri

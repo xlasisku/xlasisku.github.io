@@ -2026,6 +2026,20 @@
     "notes": ""
   },
   {
+    "word": "zomde",
+    "lang": "jbo",
+    "def": "me'au tu'a $x_1$ po $x_2$ lu'u",
+    "experimental_rafsi": [
+      "zom",
+      "zo'e"
+    ],
+    "api_rafsi": [
+      "zom",
+      "zo'e"
+    ],
+    "notes": ""
+  },
+  {
     "word": "zviki",
     "lang": "jbo",
     "def": "$x_1$ finti fo $x_4$ fe $x_2$ noi ke'a kosmu $x_3$ gi'e cnino jenai pu se kanpe lo poi'i finti ja pilno $x_3$",
