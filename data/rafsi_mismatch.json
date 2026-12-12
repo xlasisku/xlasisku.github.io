@@ -974,6 +974,18 @@
     "notes": ""
   },
   {
+    "word": "sa'a'a",
+    "lang": "en",
+    "def": "used after terminator/connector to erase group",
+    "experimental_rafsi": [
+      "saf"
+    ],
+    "api_rafsi": [
+      "saf"
+    ],
+    "notes": ""
+  },
+  {
     "word": "sefmi",
     "lang": "en",
     "def": "$x_1$ does $x_2$ [ka with two blanks] to itself; $x_1$ is in relation $x_2$ with itself.",
@@ -1026,6 +1038,18 @@
     "notes": ""
   },
   {
+    "word": "si'i'i",
+    "lang": "en",
+    "def": "erases previous tanru element in zei-lujvo, erases previous rafsi in lujvo",
+    "experimental_rafsi": [
+      "sif"
+    ],
+    "api_rafsi": [
+      "sif"
+    ],
+    "notes": ""
+  },
+  {
     "word": "so'y",
     "lang": "en",
     "def": "number/quantifier: almost none.",
@@ -1057,6 +1081,18 @@
       "sem"
     ],
     "notes": "'mi do su'ei damba' is the same as 'mi do se xi vei pa .e re damba' and means \"We fight with each other\". Proposed rafsi: -sem-."
+  },
+  {
+    "word": "su'u'u",
+    "lang": "en",
+    "def": "removes all preceding tanru-elements in zei-lujvo, removes all preceding rafsi in lujvo",
+    "experimental_rafsi": [
+      "suf"
+    ],
+    "api_rafsi": [
+      "suf"
+    ],
+    "notes": ""
   },
   {
     "word": "supso",
@@ -1093,27 +1129,6 @@
       "cet"
     ],
     "notes": "See also: {tcetace}, {delfinu}, {marsopa}, {orka}, {mabru}, {jaurxa'u}. May take rafsi -cet-."
-  },
-  {
-    "word": "tende",
-    "lang": "en",
-    "def": "$x_1$ (entity) tends, has tendency to $x_2$ (property of $x_1$)",
-    "jvotci_rafsi": [
-      "te'e"
-    ],
-    "notes": "See {dikni}, {lakne}. Proposed rafsi: -te'e-"
-  },
-  {
-    "word": "to'ai",
-    "lang": "en",
-    "def": "conversion: move/promote ['drag-and-drop'] 3rd place to 1st position. Everything else stays in the same order.",
-    "jvotci_rafsi": [
-      "toz"
-    ],
-    "guessed_notes_rafsi": [
-      "toz"
-    ],
-    "notes": "Before: x1 x2 x3 x4 x5, after: x3 x1 x2 x4 x5. Has the same effect as \"te se\". Proposed rafsi: -toz-. See also {vo'ai}, {xo'ai}."
   },
   {
     "word": "tokpo",
@@ -1218,18 +1233,6 @@
     "notes": ""
   },
   {
-    "word": "vo'ai",
-    "lang": "en",
-    "def": "conversion: move/promote 4th place to 1st position. Everything else stays in the same order.",
-    "jvotci_rafsi": [
-      "voz"
-    ],
-    "guessed_notes_rafsi": [
-      "voz"
-    ],
-    "notes": "Before: x1 x2 x3 x4 x5, after: x4 x1 x2 x3 x5. Has the same effect as \"ve te se\". Proposed rafsi: -voz-. See also {to'ai}, {xo'ai}."
-  },
-  {
     "word": "volve",
     "lang": "en",
     "def": "$x_1$ returns to $x_2$ from $x_3$; $x_1$ moves/gives back to $x_2$ from $x_3$.",
@@ -1313,15 +1316,6 @@
       "xiv"
     ],
     "notes": "See also {bilma}, {kanro}, {mikce}. Proposed rafsi -xiv-"
-  },
-  {
-    "word": "xo'ai",
-    "lang": "en",
-    "def": "conversion: move/promote 5th place to 1st position. Everything else stays in the same order.",
-    "jvotci_rafsi": [
-      "xoz"
-    ],
-    "notes": "Before: x1 x2 x3 x4 x5, after: x5 x1 x2 x3 x4. Has the same effect as \"xe ve te se\". Proposed rafsi: -xoz- See also {to'ai}, {vo'ai}."
   },
   {
     "word": "xo'e",
@@ -1924,15 +1918,6 @@
       "cet"
     ],
     "notes": "srana zo {tcetace} .e zo {delfinu} .e zo {marsopa} .e zo {orka} .e zo {mabru} .e zo {jaurxa'u} .i ka'e rafsi cpacu ra'oi -cet-"
-  },
-  {
-    "word": "tende",
-    "lang": "jbo",
-    "def": "$x_1$ zukte ja ckaji $x_2$ va'o lo nu no da fanta lo nu $x_1$ zukte ja ckaji $x_2$",
-    "jvotci_rafsi": [
-      "te'e"
-    ],
-    "notes": "{zukte}; {ckaji}; {fanta}"
   },
   {
     "word": "va'arga",
