@@ -983,7 +983,7 @@
     "api_rafsi": [
       "saf"
     ],
-    "notes": ""
+    "notes": "allows for erasure of {bo}/{co} constructs, unlike {sa}"
   },
   {
     "word": "sefmi",
@@ -1831,6 +1831,18 @@
       "lok"
     ],
     "notes": "srana zo {cinki} .e zo {jukni} .e zo {cumba} .e zo {cakyjukni} .i selti'i rafsi fa ra'oi -lok-"
+  },
+  {
+    "word": "moxna",
+    "lang": "jbo",
+    "def": "$x_1$ mleca lo banzu $x_2$ ma'i $x_3$ .i $x_1$ mleca lo mansa be $x_3$ bei $x_2$",
+    "experimental_rafsi": [
+      "mox"
+    ],
+    "api_rafsi": [
+      "mox"
+    ],
+    "notes": "{lo} {toldu'e} cu se claxu ja ke se .avju jai se fliba da ma'i de .i {lo} {moxna} cu me le zvati gi'e ju'aku'i na'e banzu .i va'i lo moxna jo'u lo toldu'e cu simxu mulgaukansa to (seri'ibo ri ra te sumji lo {sacni}) toi .i srana zo {toldu'e} .e zo {dukse} .e zo {ranlu} .e zo {sacni} .e zo {banzu} .e zo {mo'anzu} .e zo {mo'a}"
   },
   {
     "word": "mu'umgu",

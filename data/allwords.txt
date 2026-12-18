@@ -9050,6 +9050,7 @@ en brabracrida
 en brabrajamblo
 en bracai
 en bracakrespa
+en bracanti
 en bracelxa
 en bracelxa'i
 en bracutci
@@ -9483,6 +9484,7 @@ en canti
 en cantrau
 en cantu'a
 en cantybargau
+en cantyrebla
 en canxada
 en canxais
 en canzi
@@ -10051,6 +10053,7 @@ en ciska
 en ciska zei uidje
 en ciskrpeuedji
 en ciskylarcu
+en ciskyta'o
 en cisma
 en cismyfra
 en cismytai
@@ -10255,6 +10258,7 @@ en cmabi'o
 en cmabu'u
 en cmaca'e
 en cmacai
+en cmacanti
 en cmacelxa'i
 en cmaci
 en cmacifnu
@@ -11094,6 +11098,7 @@ en dalcrane
 en dalgapru
 en dalgeko
 en dalgunma
+en dalji'esle
 en dalkastora
 en dalkastoro
 en dalko'ala
@@ -11321,6 +11326,7 @@ en daxsa'e
 en daxsna
 en daxstu
 en daxyka'a
+en daxyvoksna
 en dazmoipru
 en dazroi
 en de
@@ -11454,6 +11460,7 @@ en denriku
 en denrikuti'e
 en denrixtolku'o
 en denrixtolku'oti'e
+en densna
 en densru
 en densrumikce
 en denstela
@@ -11463,6 +11470,7 @@ en denxi'u
 en denzalgomboi
 en denzalgomja
 en denzalvi
+en denzbisna
 en depca'u
 en depcni
 en depkumfa
@@ -11854,6 +11862,7 @@ en dornilteikeznulfau
 en dornilteikezraifau
 en dornilteikezraifaufa'a
 en dortaki
+en dortodycaineixrula
 en dortoldi
 en dotco
 en dotri'osanso
@@ -13202,8 +13211,11 @@ en galtuni
 en galtupcra
 en galxe
 en galxejbo'u
+en galxyda'ivoksna
 en galxyfe'a
 en galxypunli
+en galxysna
+en galxyzbisna
 en gambaru
 en gambiia
 en gamdegi
@@ -13327,6 +13339,8 @@ en geirki'a
 en geirxe'o
 en geirzdi
 en geizma
+en gejde'i
+en gejdenzbisna
 en gejrdauko
 en gejyko'i
 en gejystani
@@ -13518,6 +13532,7 @@ en glivla
 en glixi'o
 en glokesi
 en glosa
+en glucesi
 en gluli
 en glumamela
 en glupreselkei
@@ -13601,6 +13616,7 @@ en greke'a
 en grekla
 en greku
 en greku zei uidje
+en grenaba
 en grepu
 en gretera
 en gribatke zei uidje
@@ -14088,6 +14104,8 @@ en i'oi'a
 en i'oi'a'o
 en i'onai
 en i'u
+en i'u'a
+en i'u'u
 en i'unai
 en i'y
 en i,osif
@@ -14512,6 +14530,10 @@ en jarjinme
 en jarki
 en jarkitybli
 en jarmau
+en jarmoldru
+en jarmoldrusna
+en jarmoldruyzbisna
+en jarmoldruzbisna
 en jarmolgapru
 en jarnezi
 en jarple
@@ -16148,6 +16170,7 @@ en kenri'a
 en kensa
 en kenske
 en kensle
+en kenspi
 en kensylitru
 en kentauru
 en kerbali
@@ -16466,6 +16489,7 @@ en klupanido
 en klupau
 en klupe
 en klupefo
+en klupeia
 en klura'a
 en klusei
 en kluske
@@ -16633,6 +16657,7 @@ en kovrfrugilegu
 en kovrkoloio
 en kovycmo
 en kra'anbe
+en kracanti
 en krafamtei
 en kraga'igau
 en krai'a
@@ -18692,9 +18717,11 @@ en moldadyko'u
 en moldandu
 en molde
 en moldova
+en moldru
 en moldrudandu
 en moldrudandu zei inflamati
 en moldruji'o
+en moldrusna
 en molgai
 en molgapru
 en molgle
@@ -20849,6 +20876,7 @@ en pipmu'u
 en pipmulkla
 en pipno
 en piptsuku
+en pipy'anka
 en pipybanfi
 en pipyboi
 en pipygau
@@ -20936,6 +20964,7 @@ en plebo'o
 en pledakli
 en pledi'i
 en plejaita'o
+en plejaitci
 en pleji
 en plekarda
 en plekarni
@@ -21531,6 +21560,9 @@ en ranji
 en ranlu
 en ranmi
 en ranmoldru
+en ranmoldrusna
+en ranmoldruyzbisna
+en ranmoldruzbisna
 en ranmolgapru
 en ranmrdrakono
 en ransu
@@ -22143,6 +22175,7 @@ en roksfe
 en rokske
 en roksodna
 en rokspi
+en roktitspi
 en rokybakfu
 en rokybixmivborvelvi'u
 en rokybixygau
@@ -22490,6 +22523,7 @@ en rurtefordi
 en rusko
 en ruslabno
 en rusmi
+en rusnski
 en rusy'ainvu
 en rusycindu
 en rusycinse
@@ -22533,6 +22567,7 @@ en ruxmai
 en ruxpe'o
 en ruxpre
 en ruxse'i
+en ruxse'ickopudvensa
 en ruxycrida
 en ruxyxadle'a
 en ruxyzau
@@ -22787,6 +22822,7 @@ en sanmari
 en sanmi
 en sanmytci
 en sanra
+en sanrybo'i
 en sansanbau
 en sanserife
 en sanso
@@ -25128,6 +25164,7 @@ en slemidju
 en sleniiu
 en slepau
 en slexu
+en slexypu'o
 en sli'au
 en slicargau
 en slicka
@@ -26768,6 +26805,8 @@ en tebrulspa
 en tebycinta
 en tebykemkarsna
 en tebykre
+en tebysna
+en tebzbisna
 en teca'i
 en teci'e
 en teci'o
@@ -27734,6 +27773,7 @@ en tese
 en tesei'y
 en tesete
 en tesi'u
+en test
 en testk
 en testkuk
 en teta'i
@@ -29723,6 +29763,7 @@ en xabybumru
 en xabycinse
 en xabypanryvonjgatai
 en xabyplu
+en xabytebysna
 en xabyxadba
 en xacyce'a
 en xacydakfu
@@ -30303,6 +30344,7 @@ en xo'o
 en xo'oi
 en xo'onai
 en xo'onmo
+en xo'ornainmo
 en xo'u
 en xobgobeli
 en xod
@@ -30335,7 +30377,6 @@ en xortas
 en xorxes
 en xotcimin
 en xotli
-en xoxnainmo
 en xozbe'i
 en xrabo
 en xraci'a
@@ -30677,6 +30718,7 @@ en zbisnava'u
 en zbusufukai
 en zdabartu
 en zdacau
+en zdackiku
 en zdacravro
 en zdacutci
 en zdadi'u
@@ -31183,6 +31225,8 @@ en zunsnagri
 en zunti
 en zurja
 en zutse
+en zuzmu
+en zuzmybi'a
 en zva'ati
 en zvabi'i
 en zvacanja
@@ -33970,6 +34014,7 @@ jbo gleua
 jbo glibau
 jbo glibepefeke
 jbo glico
+jbo glucesi
 jbo glupreselkei
 jbo gluta
 jbo go
@@ -33999,7 +34044,6 @@ jbo gratule
 jbo greke'a
 jbo greku
 jbo greku zei uidje
-jbo grenaba
 jbo grusi
 jbo grute
 jbo gu
@@ -35663,6 +35707,7 @@ jbo pinxe
 jbo pinxydja
 jbo pipmu'u
 jbo pipno
+jbo pipy'anka
 jbo pipybanfi
 jbo pipygau
 jbo piska
@@ -36787,7 +36832,9 @@ jbo tradzo
 jbo traji
 jbo trajynei
 jbo trangeni
+jbo trati
 jbo trene
+jbo tricrpice'a
 jbo tricrpopulu
 jbo tricu
 jbo trina
@@ -36810,6 +36857,7 @@ jbo tsani
 jbo tsapi
 jbo tsapyvu'i
 jbo tsekla
+jbo tsiju
 jbo tsikadoi
 jbo tsina
 jbo tsukini
@@ -36828,14 +36876,18 @@ jbo tu'itrfolo
 jbo tu'o
 jbo tu'u
 jbo tu'urbirka
+jbo tubnu
 jbo tubyspe
 jbo tugni
 jbo tujbalji
+jbo tujli
 jbo tumcakrespa
 jbo tumgre
+jbo tumla
 jbo tumsfeni'a
 jbo tunba
 jbo tunka
+jbo tunkata
 jbo tunlo
 jbo tunta
 jbo tupcidni
@@ -36983,6 +37035,7 @@ jbo vi'o
 jbo vi'u
 jbo vi'usta
 jbo vibna
+jbo vidni
 jbo vidnyja'o
 jbo vidnyjarco
 jbo vidnyxra
@@ -37000,7 +37053,9 @@ jbo vimsivypalku
 jbo vimtizbru
 jbo vincau
 jbo vindu
+jbo vinji
 jbo vinpa
+jbo vipsi
 jbo virnkorona
 jbo virnu
 jbo virperi
@@ -37050,6 +37105,7 @@ jbo vonca'u
 jbo vondei
 jbo vorgreku
 jbo vorme
+jbo vraga
 jbo vrejai
 jbo vreji
 jbo vreta
