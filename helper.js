@@ -1,19 +1,22 @@
 const id = (x) => document.getElementById(x);
-function createHTMLElement(tag, props, children) {
+
+function createHTMLElement(tag, props, children = []) {
   const element = document.createElement(tag);
-  Object.assign(element, props);
-  for (const child of children) {
-    if (child) {
-      element.append(child);
-    }
-  }
+  if (props) Object.assign(element, props);
+  element.append(...children.filter((child) => child !== null && child !== undefined));
   return element;
 }
+
 function jvoptionsUrl() {
-  var vars = "";
-  if (config.jvops != "A1g") vars = "&lujvo=" + config.jvops;
-  return vars;
+  return config.jvops != "A1g" ? "&lujvo=" + config.jvops : "";
 }
+
+function searchUrl(query) {
+  const params = new URLSearchParams();
+  params.set("q", query);
+  return "?" + params.toString() + jvoptionsUrl();
+}
+
 function jvops2str(jvops) {
   let str = "";
   if (jvops.generateCmevla) str += "c";
@@ -26,6 +29,7 @@ function jvops2str(jvops) {
   if (jvops.allowMZ) str += "z";
   return str;
 }
+
 function str2jvops(str) {
   let jvops = {};
   const procd = procjvopstr(str);
@@ -45,6 +49,7 @@ function str2jvops(str) {
       : YHyphenSetting.STANDARD;
   return jvops;
 }
+
 function procjvopstr(str) {
   // kıjı hóı míru Lucı <5
   let set = new Set();
@@ -85,151 +90,200 @@ function isLujvo(s) {
     return false;
   }
 }
+
 function convertJSONToHTMLElement(json) {
-  const r = RAFSI_LIST.get(json.word) ?? [];
-  const JVOPS = str2jvops(config.jvops);
-  const entry = createHTMLElement("div", { className: "entry" }, [
-    createHTMLElement("p", null, [
+  const word = json.word;
+  const rafsi = RAFSI_LIST.get(word) ?? [];
+  const jvops = str2jvops(config.jvops);
+
+  const wordLink = createHTMLElement(
+    "a",
+    {
+      className: "entry-word",
+      href: searchUrl(word),
+    },
+    [word],
+  );
+  const title = createHTMLElement("h2", { className: "entry-title" }, [wordLink]);
+
+  let rafsiElement = null;
+  if (rafsi.length) {
+    rafsiElement = createHTMLElement("i", { className: "entry-rafsi" }, [
+      rafsi.join(" "),
+    ]);
+  } else if (isLujvo(word)) {
+    const veljvo = getVeljvo(word, jvops).join(" ");
+    rafsiElement = createHTMLElement("i", { className: "entry-rafsi" }, [
+      "→ ",
+      createHTMLElement("a", { href: searchUrl(veljvo) }, [veljvo]),
+    ]);
+  }
+
+  const metadata = [];
+  if (json.selmaho) {
+    metadata.push(
       createHTMLElement(
         "a",
         {
-          href: "?q=" + json.word + jvoptionsUrl(),
-          className: "w",
+          className: "entry-selmaho",
+          href: searchUrl(json.selmaho),
         },
-        [createHTMLElement("b", null, [json.word])],
-      ),
-      " ",
-      r.length || isLujvo(json.word)
-        ? createHTMLElement(
-            "i",
-            { className: "rafsi" },
-            [
-              r.join(" ") || [
-                createHTMLElement("span", {}, ["→ "]),
-                createHTMLElement(
-                  "a",
-                  {
-                    href:
-                      "?q=" +
-                      encodeURIComponent(
-                        getVeljvo(json.word, JVOPS).join(" "),
-                      ) +
-                      jvoptionsUrl(),
-                  },
-                  [getVeljvo(json.word, JVOPS).join(" ")],
-                ),
-              ],
-            ].flat(),
-          )
-        : null,
-      " ",
-      json.selmaho
-        ? createHTMLElement(
-            "a",
-            { href: "?q=" + encodeURIComponent(json.selmaho) + jvoptionsUrl() },
-            [
-              createHTMLElement("code", { className: "selmaho" }, [
-                json.selmaho,
-              ]),
-            ],
-          )
-        : null,
-      " ",
-      createHTMLElement(
-            "a",
-            {
-              href:
-                "https://lensisku.lojban.org/en/valsi/" +
-                json.word.replace(/ /g, "_"),
-              target: "_blank",
-            },
-            [
-              json.score >= 1000
-                ? '"official"'
-                : json.score < 0
-                  ? json.score
-                  : "+" + json.score,
-              " ↗",
-            ],
-      ),
-      " ",
-      createHTMLElement("code", {}, [json.lang || ""]),
-    ]),
-    createHTMLElement("p", null, replaceLinks(json.definition).els),
-    json.notes
-      ? createHTMLElement("details", null, [
-          createHTMLElement("summary", null, [
-            "more info",
-            / /.test(replaceLinks(json.notes).text)
-              ? createHTMLElement("span", null, [
-                  " • ",
-                  createHTMLElement(
-                    "a",
-                    {
-                      href:
-                        "?q=" +
-                        encodeURIComponent(replaceLinks(json.notes).text) +
-                        jvoptionsUrl(),
-                    },
-                    ["open all links"],
-                  ),
-                ])
-              : null,
+        [
+          createHTMLElement("span", { className: "entry-badge" }, [
+            json.selmaho,
           ]),
-          createHTMLElement("p", null, replaceLinks(json.notes).els),
-        ])
-      : null,
-  ]);
-  return entry;
-}
-function replaceLinks(str) {
-  var bits = str.replace(/\$/g, "💵$").split("💵");
-  var text = "";
-  for (var i = 0; i < bits.length; i++) {
-    if (i % 2 == 0 || i == bits.length - 1) {
-      if (i) {
-        bits[i] = bits[i].slice(1);
-        bits[i - 1] = bits[i - 1] + "$";
-      }
-      bits[i] = bits[i]
-        .replace(/\{/g, "📦{")
-        .replace(/\}/g, "}📦")
-        .split("📦")
-        .map((item) => {
-          if (/\{[a-g'i-pr-vx-z., ]+\}/i.test(item)) {
-            text += " " + item.slice(1, -1);
-            return createHTMLElement(
-              "a",
-              {
-                href: "?q=" + item.slice(1, -1) + jvoptionsUrl(),
-              },
-              item.slice(1, -1),
-            );
-          } else {
-            return item;
-          }
-        });
-    }
+        ],
+      ),
+    );
   }
-  return { els: bits.flat(), text: text.trim() };
+
+  const score =
+    json.score >= 1000
+      ? '"official"'
+      : json.score < 0
+        ? String(json.score)
+        : "+" + json.score;
+  metadata.push(
+    createHTMLElement(
+      "a",
+      {
+        className: "entry-source",
+        href:
+          "https://lensisku.lojban.org/en/valsi/" +
+          encodeURIComponent(word.replace(/ /g, "_")),
+        target: "_blank",
+        rel: "noopener noreferrer",
+        title: "view on lensisku",
+        "aria-label": "view on lensisku; score " + score,
+      },
+      [score],
+    ),
+  );
+
+  if (json.lang) {
+    metadata.push(
+      createHTMLElement("span", { className: "entry-badge" }, [json.lang]),
+    );
+  }
+
+  const definition = replaceLinks(json.definition);
+  const entryChildren = [
+    createHTMLElement("header", { className: "entry-header" }, [
+      title,
+      rafsiElement,
+      metadata.length
+        ? createHTMLElement(
+            "div",
+            {
+              className: "entry-meta",
+              role: "group",
+              "aria-label": "entry metadata",
+            },
+            metadata,
+          )
+        : null,
+    ]),
+    createHTMLElement("p", { className: "entry-definition" }, definition.els),
+  ];
+
+  if (json.notes) {
+    const notes = replaceLinks(json.notes);
+    const relatedLink = notes.text
+      ? createHTMLElement("p", { className: "entry-note-links" }, [
+          createHTMLElement("a", { href: searchUrl(notes.text) }, [
+            "open linked words",
+          ]),
+        ])
+      : null;
+
+    entryChildren.push(
+      createHTMLElement("details", { className: "entry-notes" }, [
+        createHTMLElement("summary", null, ["more info"]),
+        createHTMLElement("div", { className: "entry-notes-content" }, [
+          createHTMLElement("p", null, notes.els),
+          relatedLink,
+        ]),
+      ]),
+    );
+  }
+
+  return createHTMLElement("article", { className: "entry" }, entryChildren);
 }
+
+// bitch ass chat gpt removed my beautiful link converting algorithm smh (iykyk)
+function replaceLinks(str) {
+  const elements = [];
+  const linkedWords = [];
+  let inMath = false;
+  let text = "";
+
+  function flushText() {
+    if (text) elements.push(text);
+    text = "";
+  }
+
+  for (const part of str.split(/(\$)/)) {
+    if (part === "$") {
+      text += part;
+      inMath = !inMath;
+      continue;
+    }
+
+    if (inMath) {
+      text += part;
+      continue;
+    }
+
+    const pattern = /\{([a-g'i-pr-vx-z., ]+)\}/gi;
+    let lastIndex = 0;
+
+    for (const match of part.matchAll(pattern)) {
+      const index = match.index;
+      const query = match[1];
+      text += part.slice(lastIndex, index);
+      flushText();
+      elements.push(
+        createHTMLElement(
+          "a",
+          {
+            className: "inline-word-link",
+            href: searchUrl(query),
+          },
+          [query],
+        ),
+      );
+      linkedWords.push(query);
+      lastIndex = index + match[0].length;
+    }
+
+    text += part.slice(lastIndex);
+  }
+
+  flushText();
+  return { els: elements, text: linkedWords.join(" ") };
+}
+
 function load(res, page) {
   const start = page * 100;
   const end = (page + 1) * 100;
-  var nodes = [];
-  for (var i = start; i < end; i++) {
-    if (res[i]) {
-      nodes.push(convertJSONToHTMLElement(res[i][0]));
-    }
+  const nodes = [];
+
+  for (let i = start; i < end; i++) {
+    if (res[i]) nodes.push(convertJSONToHTMLElement(res[i][0]));
   }
+
   id("results").append(...nodes);
-  // latex
-  temml.renderMathInElement(document.body, {
-    delimiters: [
-      { left: "$$", right: "$$", display: true },
-      { left: "$", right: "$", display: false },
-      { left: "\\(", right: "\\)", display: false },
-      { left: "\\[", right: "\\]", display: true },
-    ],
-  });
+
+  // Render math only in the newly added entries, not the entire document.
+  if (window.temml?.renderMathInElement) {
+    const options = {
+      delimiters: [
+        { left: "$$", right: "$$", display: true },
+        { left: "$", right: "$", display: false },
+        { left: "\\(", right: "\\)", display: false },
+        { left: "\\[", right: "\\]", display: true },
+      ],
+    };
+    for (const node of nodes) temml.renderMathInElement(node, options);
+  }
 }

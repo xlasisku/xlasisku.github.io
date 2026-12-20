@@ -242,6 +242,9 @@ function toggleClassById(_id, className) {
     id(_id).classList.remove(className);
   else id(_id).classList.add(className);
 }
+function setPressed(_id, pressed) {
+  id(_id).setAttribute("aria-pressed", String(pressed));
+}
 function dispatchSearchInputEvent() {
   id("search").dispatchEvent(new Event("input", { bubbles: true }));
 }
@@ -251,6 +254,9 @@ function searchMode(jvops) {
   removeClassById("rm", "checked");
   removeClassById("xm", "checked");
   addClassById("sm", "checked");
+  setPressed("sm", true);
+  setPressed("xm", false);
+  setPressed("rm", false);
   config.rhyme.on = false;
   config.regex.on = false;
   config.jvops = jvops2str(str2jvops(jvops));
@@ -265,12 +271,16 @@ function regexMode(jvops, toggletight) {
   removeClassById("sm", "checked");
   removeClassById("rm", "checked");
   addClassById("xm", "checked");
+  setPressed("sm", false);
+  setPressed("xm", true);
+  setPressed("rm", false);
   config.rhyme.on = false;
   config.regex.on = true;
   if (toggletight) {
     toggleClassById("regex-tight", "checked");
     config.regex.tight = !config.regex.tight;
   }
+  setPressed("regex-tight", !!config.regex.tight);
   config.jvops = jvops2str(str2jvops(jvops));
   id("jvop").value = config.jvops;
   id("jvo-x").disabled = config.jvops == "A1g";
@@ -283,12 +293,16 @@ function rhymeMode(jvops, toggley) {
   removeClassById("sm", "checked");
   removeClassById("xm", "checked");
   addClassById("rm", "checked");
+  setPressed("sm", false);
+  setPressed("xm", false);
+  setPressed("rm", true);
   config.rhyme.on = true;
   config.regex.on = false;
   if (toggley) {
     toggleClassById("rhyme-y", "checked");
     config.rhyme.ignorey = !config.rhyme.ignorey;
   }
+  setPressed("rhyme-y", !!config.rhyme.ignorey);
   config.jvops = jvops2str(str2jvops(jvops));
   id("jvop").value = config.jvops;
   id("jvo-x").disabled = config.jvops == "A1g";

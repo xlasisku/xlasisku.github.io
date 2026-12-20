@@ -55,7 +55,7 @@ function search(query) {
   } else if (config.regex.on) {
     var rgx;
     try {
-      rgx = new RegExp(config.regex.tight ? "^(" + h(query) + ")$" : h(query), "i");
+      rgx = new RegExp(config.regex.tight ? "^(?:" + h(query) + ")$" : h(query), "i");
     } catch (e) {
       return [];
     }

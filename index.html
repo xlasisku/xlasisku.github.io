@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="description" content="lojban dictionary searcher :3" />
-    <link rel="shortcut icon" href="cmaxra.png" type="image/png" />
+    <link rel="shortcut icon" href="cmaxra.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="temml/dist/temml.min.js"></script>
     <script defer src="latkerlo-jvotci/js/docs/data.js"></script>
@@ -19,57 +19,73 @@
   </head>
 
   <body id="main">
-    <h1>la xlasisku</h1>
-    <p class="sub bal">
-      <a href="https://github.com/xlasisku/xlasisku.github.io" target="_blank">
-        github repo
-      </a>
-    </p>
-    <p>
-      <span class="nobr opt">
-        <button id="sm" disabled>normal</button>
-        <button id="xm" disabled>regex</button>
-        <button id="rm" disabled>rhyme</button>
-      </span>
-      <span class="nobr">
-        <label for="jvop">lujvo settings:</label>
-        <input name="jvop" id="jvop" type="text" value="A1g" size="6" />
-        <button class="nopad" id="jvo-x" disabled>reset</button>
-        <a href="jvoptions.html" target="_blank">help</a>
-      </span>
-      <br />
-      <span class="regexonly">
-        <span class="nobr opt">
-          <button id="regex-tight">wrap in <code>^( )$</code></button>
-        </span>
-      </span>
-      <span class="rhymeonly">
-        <span class="nobr opt">
-          <button id="rhyme-y">ignore y</button>
-        </span>
-      </span>
-    </p>
-    <div id="fakebox">
-      <input
-        type="text"
-        id="search"
-        name="search"
-        autocomplete="off"
-        spellcheck="false"
-        autocapitalize="off"
-        autocorrect="off"
-        placeholder="loading"
-        disabled
-        size="1"
-      />&nbsp;
-      <span id="clear-wrap">
-        <button class="clear nopad" id="clear">×</button>
-      </span>
-    </div>
-    <div id="info"></div>
-    <div id="length"></div>
-    <div id="results"></div>
-    <div id="bottom"></div>
+    <header class="site-header">
+      <h1>la xlasisku</h1>
+      <p class="site-link">
+        <a href="https://github.com/xlasisku/xlasisku.github.io" target="_blank" rel="noopener noreferrer">
+          github repo
+        </a>
+      </p>
+    </header>
+
+    <main>
+      <section class="search-panel" aria-label="Dictionary search">
+        <div class="toolbar">
+          <div class="mode-controls">
+            <div class="opt mode-switch" role="group" aria-label="Search mode">
+              <button id="sm" type="button" aria-pressed="false" disabled>normal</button>
+              <button id="xm" type="button" aria-pressed="false" disabled>regex</button>
+              <button id="rm" type="button" aria-pressed="false" disabled>rhyme</button>
+            </div>
+
+            <div class="mode-options">
+              <span class="regexonly opt">
+                <button id="regex-tight" type="button" aria-pressed="false">wrap in <code>^$</code></button>
+              </span>
+              <span class="rhymeonly opt">
+                <button id="rhyme-y" type="button" aria-pressed="false">ignore y</button>
+              </span>
+            </div>
+          </div>
+
+          <div class="lujvo-options">
+            <label for="jvop">lujvo settings:</label>
+            <input name="jvop" id="jvop" type="text" value="A1g" size="6" />
+            <button id="jvo-x" type="button" disabled>reset</button>
+            <a href="jvoptions.html" target="_blank" rel="noopener noreferrer">help</a>
+          </div>
+        </div>
+
+
+        <div id="fakebox" class="search-box" role="search">
+          <input
+            type="text"
+            id="search"
+            name="search"
+            autocomplete="off"
+            spellcheck="false"
+            autocapitalize="off"
+            autocorrect="off"
+            aria-label="Search dictionary"
+            placeholder="loading"
+            disabled
+            size="1"
+          />
+          <span id="clear-wrap">
+            <button class="clear" id="clear" type="button" aria-label="Clear search">×</button>
+          </span>
+        </div>
+
+        <div id="info" aria-live="polite"></div>
+      </section>
+
+      <section class="results-panel" aria-label="Search results">
+        <div id="length" aria-live="polite"></div>
+        <div id="results"></div>
+        <div id="bottom" aria-live="polite"></div>
+      </section>
+    </main>
+
     <script src="data/jbo.js"></script>
     <script src="helper.js"></script>
     <script src="events.js"></script>
