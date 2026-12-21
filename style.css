@@ -225,11 +225,6 @@ button {
     background-color 140ms ease;
 }
 
-.opt button:hover:not(:disabled) {
-  color: var(--ink);
-  background: var(--line);
-}
-
 .opt button.checked {
   color: white;
   background: var(--accent);
@@ -263,10 +258,6 @@ button {
   font-size: 0.9rem;
 }
 
-#jvop:hover {
-  border-color: var(--accent-hover);
-}
-
 #jvop:focus-visible {
   border-color: var(--accent-hover);
   outline: none;
@@ -277,12 +268,6 @@ button {
   padding: 3px 2px;
   color: var(--muted);
   font-size: 0.86rem;
-}
-
-#jvo-x:hover:not(:disabled) {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .mode-options {
@@ -320,10 +305,6 @@ body.rhyme .rhymeonly {
     border-color 150ms ease,
     box-shadow 150ms ease,
     background-color 150ms ease;
-}
-
-#fakebox:hover {
-  border-color: var(--muted);
 }
 
 #fakebox:focus-within {
@@ -381,11 +362,6 @@ body.regex #search {
   color: var(--muted);
   font-size: 1.45rem;
   line-height: 1;
-}
-
-.clear:hover {
-  color: var(--danger);
-  background: var(--surface-soft);
 }
 
 /* search hints and validation messages */
@@ -460,11 +436,6 @@ body.regex #search {
   text-underline-offset: 3px;
 }
 
-.entry-word:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
-}
-
 .entry-rafsi {
   color: var(--muted);
   font-size: 0.88rem;
@@ -475,10 +446,6 @@ body.regex #search {
 .entry-rafsi a {
   color: inherit;
   text-decoration-color: var(--line-strong);
-}
-
-.entry-rafsi a:hover {
-  color: var(--accent-hover);
 }
 
 .entry-meta {
@@ -509,10 +476,6 @@ body.regex #search {
   vertical-align: baseline;
 }
 
-.entry-selmaho:hover {
-  color: var(--accent-hover);
-}
-
 .entry-source {
   color: var(--muted);
   text-decoration: none;
@@ -523,12 +486,6 @@ body.regex #search {
   content: "↗";
   margin-inline-start: 3px;
   font-size: 0.9em;
-}
-
-.entry-source:hover {
-  color: var(--link);
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .entry-definition {
@@ -544,13 +501,6 @@ body.regex #search {
   text-underline-offset: 2px;
 }
 
-.entry-definition a:hover,
-.entry-notes-content a:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
-  text-decoration-color: currentColor;
-}
-
 .entry-notes {
   margin-block-start: 5px;
   color: var(--muted);
@@ -562,10 +512,6 @@ body.regex #search {
   cursor: pointer;
   line-height: 1.4;
   list-style-position: outside;
-}
-
-.entry-notes summary:hover {
-  color: var(--ink);
 }
 
 .entry-note-links {
@@ -606,12 +552,6 @@ body.regex #search {
 a {
   color: var(--link);
   text-decoration: none;
-}
-
-a:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 code {
@@ -655,6 +595,69 @@ body > p {
 body > p code {
   display: inline-block;
   color: var(--accent-hover);
+}
+
+/* hover interactions */
+@media (hover: hover) {
+  .opt button:hover:not(:disabled) {
+    color: var(--ink);
+    background: var(--line);
+  }
+
+  #jvop:hover {
+    border-color: var(--accent-hover);
+  }
+
+  #jvo-x:hover:not(:disabled) {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  #fakebox:hover {
+    border-color: var(--muted);
+  }
+
+  .clear:hover {
+    color: var(--danger);
+    background: var(--surface-soft);
+  }
+
+  .entry-word:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+  }
+
+  .entry-rafsi a:hover {
+    color: var(--accent-hover);
+  }
+
+  .entry-selmaho:hover {
+    color: var(--accent-hover);
+  }
+
+  .entry-source:hover {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .entry-definition a:hover,
+  .entry-notes-content a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+  }
+
+  .entry-notes summary:hover {
+    color: var(--ink);
+  }
+
+  a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
 }
 
 
