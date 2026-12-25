@@ -8564,6 +8564,7 @@ en bemjoitco
 en bemro
 en bemtu'a
 en bemymantodi
+en bemymotsa
 en benbo'u
 en benbogda'i
 en bencra
@@ -9107,6 +9108,7 @@ en braxiiura
 en braxirma
 en brazda
 en brazdomantodi
+en brazdomotsa
 en braze'a
 en brazengau
 en brazgu
@@ -9796,6 +9798,7 @@ en cibrforso
 en cibvanci
 en cibyca'u
 en cibycte
+en cibyfrokilga'a
 en cibyfu'ivla
 en cibykarsna
 en cibykulpikta
@@ -10302,6 +10305,7 @@ en cmamudyspi
 en cmana
 en cmanajnimre
 en cmananba
+en cmanrsiiera
 en cmapagjvo
 en cmapezyzgu
 en cmapinflani
@@ -10570,6 +10574,7 @@ en cnimikce
 en cnimle
 en cninavi
 en cnino
+en cniparanoia
 en cnipu'a
 en cnirango
 en cnirei
@@ -11687,6 +11692,7 @@ en dizlo
 en dizri
 en dja'aza
 en djaZAIR
+en djabako
 en djabege
 en djabei
 en djabeipre
@@ -11795,6 +11801,7 @@ en djosefin
 en djubakfu
 en djucpe
 en djugei
+en djugono
 en djugri
 en djukemdatygu'e
 en djukra
@@ -11862,7 +11869,6 @@ en dornilteikeznulfau
 en dornilteikezraifau
 en dornilteikezraifaufa'a
 en dortaki
-en dortodycaineixrula
 en dortoldi
 en dotco
 en dotri'osanso
@@ -12314,6 +12320,7 @@ en etmoi
 en etre'o
 en etxani
 en etxanoli
+en etxili
 en evnuxo
 en exlesxe
 en exseno
@@ -12709,6 +12716,7 @@ en fi'orjoizdo
 en fi'orlabno
 en fi'ormantodi
 en fi'ormerko
+en fi'ormotsa
 en fi'orso
 en fi'ortu'a
 en fi'ortutra
@@ -12887,6 +12895,7 @@ en flecu
 en flefa'u
 en flefalgau
 en flefamtu'u
+en flemo'u
 en fleri'u
 en flero
 en fleroviiu
@@ -12897,6 +12906,7 @@ en fletroca'a
 en fletrogusmi'i
 en fletu'u
 en fletu'ugu'a
+en flezbi
 en fliba
 en flipo
 en flira
@@ -12958,6 +12968,7 @@ en fonselrango
 en fonskami
 en fonsnu
 en fonta'a
+en fontoi
 en fonxa
 en fonynoi
 en forca
@@ -13116,6 +13127,7 @@ en ga'argreku
 en ga'argrekycripu
 en ga'arkembisladru
 en ga'armantodi
+en ga'armotsa
 en ga'arpatlu
 en ga'arsaktci
 en ga'arsmicinki
@@ -13575,6 +13587,7 @@ en gorguni
 en gosxamsi
 en gosydjapla
 en gosymantodi
+en gosymotsa
 en gotro
 en gradrgu
 en gradrgu zei rinka zei sojnalsanji
@@ -14198,6 +14211,7 @@ en ikfiio
 en iklki
 en iklkitu
 en iksodida
+en ikteru
 en iku'i
 en ilka'u
 en ilkai
@@ -14444,6 +14458,7 @@ en jadypo'a
 en jafpri
 en jagdimna
 en jagdimnalpei
+en jago'ejebogo'e
 en jagri'a
 en jai
 en jai'a
@@ -14838,6 +14853,7 @@ en je'aunai
 en je'e
 en je'e'e
 en je'ebzi
+en je'ei
 en je'empe
 en je'enai
 en je'enmo
@@ -15438,6 +15454,7 @@ en jugbau
 en jugle'u
 en jugmantodi
 en jugmino
+en jugmotsa
 en jugnimre
 en jugru'u
 en jugygu'e
@@ -16551,6 +16568,7 @@ en kokaKOlys
 en kokain
 en kokcinela
 en kokmantodi
+en kokmotsa
 en kokso
 en koksypalma
 en koksytricu
@@ -16925,6 +16943,7 @@ en kunrsapfiro
 en kunrxalabastre
 en kunske
 en kunti
+en kunti bu
 en kupkla
 en kurbana
 en kurblikubli
@@ -17203,6 +17222,7 @@ en latcranguui
 en latcranoli
 en latcribe
 en latcrskinki
+en latcrteju
 en latcrxila
 en latcybanfi
 en latfekspa
@@ -17288,6 +17308,20 @@ en le sego'i
 en le tego'i
 en le vego'i
 en le xego'i
+en le zdani na jai rai zabna i ku'i le ka se vasru ri gi'e xamgu cu se mupli le varlekmi'i
+en le zdani na jai rai zabna i ku'i le varlekmi'i poi ri vasru cu mupli lo ka na xlali
+en le zdani na jai rai zabna i ku'i lo'i se vasru be ri cu te fadni le ka na xlali kei su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i lo'i se vasru be ri cu te mupli le ka na xlali kei su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i lo'i se vasru be ri cu te rirci le ka na xlali kei su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i lo'i se vasru be ri cu te steci su'o varlekmi'i le ka na xlali
+en le zdani na jai rai zabna i ku'i o'u ri vasru su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i ri na mulno xlali i mu'a ri vasru su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i ri vasru su'o varlekmi'i noi mupli lo ka na xlali
+en le zdani na jai rai zabna i ku'i ri vasru su'o xamgu po'u mu'a le varlekmi'i
+en le zdani na jai rai zabna i ku'i sei ri na mulno xlali ri vasru su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i sei ri su'o da zabna ri vasru su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i sei su'o da se zabna ri vasru su'o varlekmi'i
+en le zdani na jai rai zabna i ku'i ui ru'e ri vasru su'o varlekmi'i
 en le'a
 en le'a'au
 en le'ai
@@ -17854,6 +17888,7 @@ en mai'u'e
 en mai'u'ei
 en maiaimit
 en maiamis
+en maik
 en mailzi
 en mainde
 en mairka'u
@@ -18274,6 +18309,7 @@ en merfiti
 en mergu'e
 en merja'a
 en merje'a
+en merjena
 en merji
 en merjinme
 en merkadno
@@ -18380,6 +18416,7 @@ en mifnrotpaci
 en mifra
 en mifsle
 en mifsulena
+en mifta'a
 en miglmorfi
 en miiAmiiak
 en miiamip
@@ -18478,6 +18515,7 @@ en mirtilo
 en mirtilu
 en miskai
 en misno
+en mispa'i
 en mispre
 en misro
 en misrybau
@@ -18781,6 +18819,7 @@ en mosyvi'u
 en motcikos
 en motcis
 en motsa
+en motsrempusa
 en motsyske
 en moxna
 en moxnibzanborpai
@@ -18824,6 +18863,7 @@ en mromumi
 en mronalspe
 en mronunsla
 en mropezmantodi
+en mropezmotsa
 en mrori'a
 en mrori'i
 en mroro'i
@@ -19056,6 +19096,7 @@ en na'e'o'e
 en na'ebo
 en na'efa'a
 en na'ei
+en na'ensiklopedis
 en na'epu'i
 en na'i
 en na'i'a
@@ -20174,6 +20215,7 @@ en opsidjano
 en ordiia
 en ordre
 en orgasme
+en orjoli
 en orka
 en orkestra
 en orko
@@ -20386,6 +20428,7 @@ en panzga
 en panzi
 en papa
 en papcpi
+en papfiio
 en papka
 en papkufra
 en papri
@@ -20638,6 +20681,7 @@ en pelpeli
 en pelri'o
 en pelselkre
 en pelsmela
+en pelterbi'a
 en pelxu
 en pelylatna
 en pelzilska
@@ -20647,9 +20691,11 @@ en pemcrlimriki
 en pemcrsenru
 en pemcrsoneto
 en pemcrxaiku
+en pemdortodycaineixrula
 en pemi
 en pempau
 en pempra
+en pemruxse'ickopudvensa
 en pemsa'a
 en pemsoneto
 en pemsuua
@@ -20734,6 +20780,7 @@ en pexsalta
 en pextamca
 en pezli
 en peznebmantodi
+en peznebmotsa
 en pezri'oxu'i
 en pezrulsi'e
 en pezycinki
@@ -21233,6 +21280,7 @@ en prezi'ezva
 en prezumpo'e
 en prigau
 en prije
+en prilecuca
 en prilercu'aca'a
 en priliio
 en primate
@@ -21571,6 +21619,7 @@ en ranti
 en ranxi
 en rapcki
 en rapcreze'a
+en rapfidoptra
 en rapfinti
 en rapli
 en rapsku
@@ -21597,6 +21646,7 @@ en rarselfra
 en rarsevda
 en rarske
 en rartapla
+en rarvaby'olju
 en rarvanbi
 en rarvelcange
 en rarzi'ejva
@@ -21854,6 +21904,7 @@ en rengarna
 en rengarnilganra
 en renka
 en renkla
+en renma'e
 en reno
 en renomei
 en renono
@@ -22044,6 +22095,7 @@ en rilsle
 en rilsletei
 en rilti
 en rimni
+en rimpemci
 en rinci
 en rincki
 en rincyca'o
@@ -22229,6 +22281,7 @@ en rongunma
 en ronjinme
 en ronjoizdotu'a
 en ronmantodi
+en ronmotsa
 en ronperli
 en ronri'izgi
 en ronro
@@ -22246,6 +22299,8 @@ en rorci
 en rore'u
 en rorlei
 en roroi
+en rospautcita
+en rostcita
 en rotpaci
 en rotsmela
 en rotsu
@@ -22458,6 +22513,7 @@ en rulfe'iganti
 en rulkemjinziljivbu
 en rulkobli
 en rulmantodi
+en rulmotsa
 en rulnakyganti
 en rulpezli
 en rulpra
@@ -22567,7 +22623,6 @@ en ruxmai
 en ruxpe'o
 en ruxpre
 en ruxse'i
-en ruxse'ickopudvensa
 en ruxycrida
 en ruxyxadle'a
 en ruxyzau
@@ -24963,6 +25018,7 @@ en singeni
 en singi
 en sinjabu
 en sinjai
+en sinkope
 en sinma
 en sinsepalumi
 en sinso
@@ -25076,6 +25132,7 @@ en skidatni
 en skifa
 en skiji
 en skikemckupli
+en skilcpenfo
 en skilofo
 en skina
 en skinoi
@@ -25870,6 +25927,7 @@ en spatrxokroma
 en spatrxorki
 en spatrxosta
 en spatrxukera
+en spatsijbe
 en spatsina
 en spatumo
 en spaune
@@ -26479,6 +26537,7 @@ en tankypli
 en tankyxu'i
 en tanlo'i
 en tanminli
+en tanpe
 en tanru
 en tanruselskiski
 en tanruskiselski
@@ -26767,6 +26826,7 @@ en tcuros
 en tcuselkai
 en tcuskuue
 en tcuti
+en tcuzu'e
 en te
 en te'a
 en te'a'a
@@ -26899,6 +26959,7 @@ en temjudri
 en temkluza
 en temli'u
 en temnilylaldo
+en tempau
 en tempru
 en tempura
 en temsalri
@@ -27790,6 +27851,10 @@ en tezda
 en tezu'e
 en tezyfrinu
 en ti
+en ti na jai rai zabna i ku'i ri fi le'i zdani cu fadni fe le ka vasru su'o varlekmi'i
+en ti na jai rai zabna i ku'i ri fi le'i zdani cu mupli fe le ka vasru su'o varlekmi'i
+en ti na jai rai zabna i ku'i ri fi le'i zdani cu rirci fe le ka vasru su'o varlekmi'i
+en ti na jai rai zabna i ku'i ri fi le'i zdani cu se steci fe le ka vasru su'o varlekmi'i
 en ti'a
 en ti'e
 en ti'ekla
@@ -27885,6 +27950,7 @@ en tinzga
 en tipre
 en tiptiuitce
 en tipyboi
+en tirgina
 en tirkece
 en tirkice
 en tirlasino
@@ -28818,6 +28884,7 @@ en va'inai
 en va'islinku'i
 en va'o
 en va'oi
+en va'oxe'eda
 en va'u
 en va'u'ai
 en va'urpante
@@ -29392,6 +29459,7 @@ en vinsmi
 en vinsuna
 en vinta
 en vinti'e
+en vinvili
 en vinzoru
 en vipci'e
 en vipkagni
@@ -29727,8 +29795,10 @@ en xa zei zgabube
 en xa!
 en xa'a
 en xa'a'a
+en xa'a'ei
 en xa'afcmo
 en xa'ai
+en xa'ai'ei
 en xa'anze
 en xa'anzu
 en xa'ardakfu
@@ -29738,10 +29808,12 @@ en xa'arvau
 en xa'au
 en xa'aucmo
 en xa'e
+en xa'e'ai
 en xa'ei
 en xa'ei'o
 en xa'ei'u
 en xa'i
+en xa'i'ei
 en xa'o
 en xa'oi
 en xa'oi'a'oi'a
@@ -29995,6 +30067,7 @@ en xarpei
 en xarpre
 en xarpresmitra
 en xarpuna
+en xarzane
 en xas
 en xaskemcakcurnu
 en xaskemcakydja
@@ -30332,9 +30405,11 @@ en xluzerma'esazri
 en xm
 en xo
 en xo'a
+en xo'a'ei
 en xo'ai
 en xo'au
 en xo'e
+en xo'e'ai
 en xo'e'o
 en xo'e'o'e
 en xo'e'o'ei
@@ -30395,6 +30470,7 @@ en xraski
 en xrasni
 en xrata
 en xratai
+en xratcita
 en xrazme
 en xre'abniienybau
 en xrebau
@@ -30409,6 +30485,7 @@ en xriso
 en xrisobibliia
 en xrisomasa
 en xrison
+en xrisrmasa
 en xrixruba
 en xrmAiynis
 en xrojai
@@ -31108,6 +31185,7 @@ en zmufoi
 en zmujalna
 en zmutu'a
 en zo
+en zo vaslrvlsrvalsrvla valsrvlsrvalsrvla fo me'o sy ly ry vy ly sy ry vy
 en zo'a
 en zo'ai
 en zo'anjo
@@ -32062,6 +32140,7 @@ en-simple morko
 en-simple morna
 en-simple morsi
 en-simple mosra
+en-simple motsa
 en-simple mraji
 en-simple mrilu
 en-simple mruli
@@ -32880,6 +32959,7 @@ jbo bei'e
 jbo bejmi
 jbo bekpi
 jbo bemro
+jbo bemymotsa
 jbo bende
 jbo bengo
 jbo benji
@@ -32980,6 +33060,7 @@ jbo bratybakfu
 jbo bratycarvi
 jbo braxeky'opfete
 jbo brazdomantodi
+jbo brazdomotsa
 jbo brazo
 jbo bredi
 jbo bredito
@@ -33559,6 +33640,7 @@ jbo ditcma
 jbo ditcu
 jbo ditybra
 jbo dizlo
+jbo djabako
 jbo djacu
 jbo djalazani
 jbo djamila
@@ -33577,6 +33659,7 @@ jbo djine
 jbo djirafa
 jbo djisku
 jbo djizu'e
+jbo djugono
 jbo djuno
 jbo djuse'i
 jbo djusi'u
@@ -33818,6 +33901,7 @@ jbo fi'i'e
 jbo fi'inai
 jbo fi'o
 jbo fi'ormantodi
+jbo fi'ormotsa
 jbo fi'ortu'a
 jbo fi'u
 jbo fickanpe
@@ -33908,6 +33992,7 @@ jbo ga
 jbo ga'a
 jbo ga'arkembisladru
 jbo ga'armantodi
+jbo ga'armotsa
 jbo ga'e
 jbo ga'i
 jbo ga'icu'i
@@ -34031,6 +34116,7 @@ jbo goilgau
 jbo goilka'i
 jbo gokti
 jbo gosymantodi
+jbo gosymotsa
 jbo gotro
 jbo gradu
 jbo grafapa
@@ -34453,6 +34539,7 @@ jbo jufmei
 jbo jufra
 jbo jufsle
 jbo jugmantodi
+jbo jugmotsa
 jbo jukni
 jbo juknyxarju
 jbo jukpa
@@ -34708,6 +34795,7 @@ jbo koi
 jbo koizva
 jbo kojna
 jbo kokmantodi
+jbo kokmotsa
 jbo kolburi
 jbo kolcna
 jbo kolme
@@ -34855,6 +34943,7 @@ jbo lastu
 jbo lasybo'i
 jbo lasydakli
 jbo latcranoli
+jbo latcrteju
 jbo latkemsorprekarce
 jbo latkerlo
 jbo latmo
@@ -35203,6 +35292,8 @@ jbo morna
 jbo morsi
 jbo moskov
 jbo mosra
+jbo motsa
+jbo motsrempusa
 jbo moxna
 jbo mraji
 jbo mrena'u
@@ -35216,6 +35307,7 @@ jbo mrodimna
 jbo mrodri
 jbo mromlu
 jbo mropezmantodi
+jbo mropezmotsa
 jbo mroxadni
 jbo mruli
 jbo mu
@@ -35662,6 +35754,7 @@ jbo pevysemvlalanli
 jbo pevzifrokpre
 jbo pezli
 jbo peznebmantodi
+jbo peznebmotsa
 jbo pezycinki
 jbo pi
 jbo pi'a
@@ -35873,6 +35966,7 @@ jbo ransu
 jbo ranti
 jbo ranxi
 jbo rapcreze'a
+jbo rapfidoptra
 jbo rapli
 jbo rapmarxa
 jbo rarbancu
@@ -36004,6 +36098,7 @@ jbo rolsixu
 jbo romge
 jbo rone'e
 jbo ronmantodi
+jbo ronmotsa
 jbo ronsa
 jbo ropno
 jbo rorci
@@ -36023,6 +36118,7 @@ jbo rufsfe
 jbo rufsu
 jbo rulbakfu
 jbo rulmantodi
+jbo rulmotsa
 jbo rulrsolidago
 jbo runbau
 jbo rundini
