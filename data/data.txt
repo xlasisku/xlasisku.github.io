@@ -48877,7 +48877,7 @@ $x_1=l_1$ is calligraphy
 -n
 {ciska}+{larcu}
 ---
-ciskyta'o lujvo 1 (en)
+ciskyta'o lujvo 2 (en)
 $x_1$ is a writing board, a whiteboard or blackboard.
 ---
 cisma gismu 100000 (en)
@@ -61445,7 +61445,7 @@ fonsnu lujvo 0 (en)
 fonta'a lujvo 2 (en)
 $t_1$ talks on the phone to $t_2$ about $t_3$ in language $t_4$.
 ---
-fontoi lujvo 1 (en)
+fontoi lujvo 2 (en)
 $x_1$ calls $x_2$ on the phone
 -n
 short for fonjostoi, but I don't think phone-try could mean anything else. this is different from {fonta'a}: when you call someone they might not pick up at all.
@@ -77848,6 +77848,9 @@ krati gismu [-ka'i-] 100001 (en)
 $x_{1}$ represents/is an agent/proxy/stands-in for [absent] $x_{2}$ in matter(s)/function(s) $x_{3}$.
 -n
 Also: on behalf of.  See also cmavo list {ka'i}, {jansu}, {catni}, {vipsi}, {pulji}.
+---
+kratono fu'ivla 1 (en)
+$x_1$ is a craton.
 ---
 krauna fu'ivla 2 (en)
 $x_1$ is a crown, currency issued the crown (regal power)
@@ -126579,6 +126582,12 @@ $x_1=c_1$ is a map of terrain/area/planet $x_2=c_2=t_1$ showing formation $x_3=c
 -n
 from {tumla}+{cartu}
 ---
+tumcneske lujvo 1 (en)
+$x_1$ is geology.
+---
+tumcneskepre lujvo 1 (en)
+$x_1$ is a geologist.
+---
 tumdesku lujvo 2 (en)
 $x_1$ (land/ground) undergoes earthquake.
 ---
@@ -134624,7 +134633,7 @@ $t_1=p_1$ is an image of $t_2=p_2$ created by agent $p_3$ on medium $p_4$.
 -n
 Cf. {pixra}, {tarmi}.
 ---
-xratcita lujvo 1 (en)
+xratcita lujvo 2 (en)
 $t_1$ is a caption of $t_2=p_1$ showing information $t_3$.
 -n
 See also {rostcita}, {pixra}, {tcita}.

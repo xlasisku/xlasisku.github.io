@@ -16702,6 +16702,7 @@ en krasi
 en krastu
 en krataigo
 en krati
+en kratono
 en krauna
 en kraune
 en krazva
@@ -28585,6 +28586,8 @@ en tulpana
 en tulsna
 en tumcakrespa
 en tumcartu
+en tumcneske
+en tumcneskepre
 en tumdesku
 en tumfakli'u
 en tumgapcripu
