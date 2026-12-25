@@ -308,6 +308,9 @@ function rhymeMode(jvops, toggley) {
   id("jvo-x").disabled = config.jvops == "A1g";
   dispatchSearchInputEvent();
 }
+id("fakebox").addEventListener("click", () => {
+  id("search").focus();
+});
 id("clear").addEventListener("click", function () {
   id("search").value = "";
   id("search").focus();
