@@ -1417,18 +1417,6 @@
     "notes": "Use SE in order to reorder the sumti slots. Typically, the word in question should be a non-cmavo brivla, but this is not always the case. When used as a rafsi, it modifies the last veljvo and deletes all except the first $n$ (subscripted) sumti slots (regardless of any inferred relations between them and the sumti slots of other companion veljvo,  or of any implied filling (unless such is actually explicit), which otherwise would or could exist); in rafsi form, the subscript is implied to be 1 (meaning that all except the first unfilled sumti slot is deleted) unless explicitly specified otherwise, else veljvo structure no longer makes much sense; the subscript marker \"{xi}\" (proposed rafsi: \"-xix-\") is required for explicit specification of the subscript unless there is a veljvo bracket or tanru-grouping modifier (such as  \"{ke'e}\") which makes such interpretation the only possible option from a syntactic, semantic, AND practical standpoint. Proposed rafsi: \"-zes-\" (because the last letteral for it should be able to cluster tightly with \"-xix-\")."
   },
   {
-    "word": "zevla",
-    "lang": "en",
-    "def": "$x_1$ is a zi'evla-form word meaning $x_2$ (in Lojban); $x_1$ is morphologically a zi'evla",
-    "jvotci_rafsi": [
-      "zve"
-    ],
-    "guessed_notes_rafsi": [
-      "zve"
-    ],
-    "notes": "Synonymous to \"{zi'evla}\". Proposed {cmarafsi}: \"-zve-\"."
-  },
-  {
     "word": "zmico",
     "lang": "en",
     "def": "$x_1$ belongs to a particular class of cmavo concerned with terbri default specifications and values; $x_1$ is such a default-concerned cmavo with function/definition $x_2$ that works at level/with construct-orientation $x_3$ and with discourse duration $x_4$, in language $x_5$",
